@@ -1,0 +1,4555 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FreezeDry Harvest</title>
+
+    <link rel="stylesheet" href="/styles.css" />
+    <link rel="stylesheet" href="/footer.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght@8..144,100..1000&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/odometer.js/0.4.7/themes/odometer-theme-default.css"
+      integrity="sha512-kMPqFnKueEwgQFzXLEEl671aHhQqrZLS5IP3HzqdfozaST/EgU+/wkM07JCmXFAt9GO810I//8DBonsJUzGQsQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.css"
+    />
+
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/odometer.js/0.4.7/odometer.min.js"
+      integrity="sha512-v3fZyWIk7kh9yGNQZf1SnSjIxjAKsYbg6UQ+B+QxAZqJQLrN3jMjrdNwcxV6tis6S0s1xyVDZrDz9UoRLfRpWw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+  </head>
+  <body>
+    <nav class="header">
+      <div class="socials">
+        <div class="container">
+          <div class="col col1">
+            <!-- <div class="sect">Monday - Friday : 8AM - 5PM</div> -->
+            <div class="sect sect1">
+              <i class="fa fa-phone" aria-hidden="true"></i>
+              +254 702 748309
+            </div>
+            <div class="sect sect1">
+              <i class="fa fa-envelope" aria-hidden="true"></i>
+              support@harvestepz.com
+            </div>
+            <div class="sect">
+              <i class="fa fa-map-marker" aria-hidden="true"></i>
+              Naivasha Kenya
+            </div>
+          </div>
+          <div class="col col2">
+            <div class="media">
+              <div>
+                <a
+                  href="https://www.facebook.com/profile.php?id=61560884610539"
+                >
+                  <i class="fa fa-facebook-square" aria-hidden="true"></i>
+                </a>
+              </div>
+
+              <div>
+                <a
+                  href="https://www.linkedin.com/company/freezedry-harvest-epz-kenya-ltd/"
+                >
+                  <i class="fa fa-linkedin-square" aria-hidden="true"></i>
+                </a>
+              </div>
+
+              <div>
+                <a href="https://www.youtube.com/@HarvestEPZ">
+                  <i class="fa fa-youtube-play" aria-hidden="true"></i>
+                </a>
+              </div>
+
+              <div>
+                <a href="https://www.instagram.com/freezedryharvest/">
+                  <i class="fa fa-instagram" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="navbar">
+        <div class="container">
+          <a href="/" class="logo">
+            <img
+              src="https://harvestepz.com/wp-content/uploads/2024/07/Color.png"
+              alt=""
+            />
+          </a>
+          <button class="mobile-toggle">
+            <svg width="30" height="30" viewBox="0 0 24 24" fill="#000">
+              <path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z" />
+            </svg>
+          </button>
+          <ul class="nav-links">
+            <li><a class="active" href="/">Home</a></li>
+            <li><a href="/about">Who We Are</a></li>
+            <li><a href="/services">Our Services</a></li>
+            <li><a href="/our-value-chain">Our Value Chain</a></li>
+            <li><a href="/products">PRODUCTS</a></li>
+            <li><a href="/contact">Contact</a></li>
+            <li><a href="/blog">Blog</a></li>
+          </ul>
+          <button class="contact-btn">
+            <a href="/contact">BUY NOW</a>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <script>
+      const navbar = document.querySelector(".navbar");
+      const mobileToggle = document.querySelector(".mobile-toggle");
+      const navLinks = document.querySelector(".nav-links");
+
+      // Mobile menu toggle
+      mobileToggle.addEventListener("click", () => {
+        navLinks.classList.toggle("active");
+      });
+
+      // Scroll behavior
+      let lastScroll = 0;
+      const NAV_HEIGHT = "5rem";
+      window.addEventListener("scroll", () => {
+        const currentScroll = window.pageYOffset;
+        const heroHeight = parseInt(NAV_HEIGHT);
+
+        if (currentScroll > heroHeight) {
+          navbar.classList.add("scrolled");
+
+          // Show navbar only when scrolling up
+          if (currentScroll < lastScroll) {
+            navbar.classList.add("show");
+          } else {
+            navbar.classList.remove("show");
+          }
+        } else {
+          navbar.classList.remove("scrolled");
+          navbar.classList.remove("show");
+        }
+
+        lastScroll = currentScroll;
+      });
+    </script>
+    <main class="home">
+      <section class="layout carousel">
+        <button onclick="previousSlide()" class="arrow left">&#10094;</button>
+        <div class="slides hero">
+          <div class="slide-card slide-card1 active">
+            <img
+              src="https://harvestepz.com/wp-content/uploads/2025/11/0A0A1642.jpg"
+              alt="EcoThreads Textile Manufacturing"
+              class="hero-image"
+            />
+
+            <div class="overlay-content">
+              <div class="text-content">
+                <!-- <p class="sub-hero-head">
+                  <span
+                    ><img
+                      src="https://harvestepz.com/wp-content/uploads/2025/03/ac3ed06c-8c72-4839-baa0-6433aeaa03ec.png"
+                      alt="" /></span
+                  >100% Quality Foods
+                </p> -->
+                <h1>
+                  <span>FREEZE-DRY HARVEST </span>LEADERS IN THE FREEZE-DRY
+                  <span>INDUSTRY</span>
+                </h1>
+                <p>
+                  We transform only the finest, sustainably grown fruits, herbs
+                  and vegetables, into lightweight, nutrient-rich snacks and
+                  culinary condiments; using state-of-the-art freeze-drying
+                  technology.
+                </p>
+                <div class="btn-wrap">
+                  <button onclick="window.location.href='/about'">
+                    DISCOVER
+                    <span></span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="slide-card slide-card2">
+            <div class="overlay-content">
+              <div class="text-content">
+                <h1>
+                  <span>Preserving </span>Freshness,
+                  <span>Perfecting </span>Quality
+                </h1>
+                <p>
+                  We are committed to the highest standards of food safety and
+                  traceability in every agricultural produce we touch, adding
+                  value while maintaining sustainable practices.
+                </p>
+                <div class="btn-wrap">
+                  <button onclick="window.location.href='/about'">
+                    DISCOVER
+                    <span></span>
+                  </button>
+                </div>
+              </div>
+              <div class="image-overlay">
+                <img
+                  src="https://harvestepz.com/wp-content/uploads/2025/11/0A0A1434-scaled.jpg"
+                  alt=""
+                  class="image-overlay2"
+                />
+              </div>
+            </div>
+          </div>
+
+          <div class="slide-card slide-card3">
+            <div class="overlay-content">
+              <div class="image-overlay">
+                <img
+                  src="https://harvestepz.com/wp-content/uploads/2025/04/0A0A9591.png"
+                  alt=""
+                />
+              </div>
+
+              <div class="text-content">
+                <h1>
+                  <span>Preserving </span>Freshness, Perfecting
+                  <span>Quality</span>
+                </h1>
+                <p>
+                  We preserve real flavor and nutritional value, no additives,
+                  no preservatives, just pure goodness from Kenyan farms to You.
+                </p>
+                <div class="btn-wrap">
+                  <button onclick="window.location.href='/about'">
+                    DISCOVER
+                    <span></span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="pagination"></div>
+
+        <button onclick="nextSlide()" class="arrow right">&#10095;</button>
+      </section>
+
+      <script>
+        let slideIndex = 1;
+        let autoAdvanceTimeout;
+
+        // Create pagination dots
+        function createPagination() {
+          const slides = document.getElementsByClassName("slide-card");
+          const paginationContainer = document.querySelector(".pagination");
+          paginationContainer.innerHTML = ""; // Clear existing dots
+
+          for (let i = 0; i < slides.length; i++) {
+            const dot = document.createElement("span");
+            dot.className = "dot";
+            dot.onclick = () => currentSlide(i + 1);
+            paginationContainer.appendChild(dot);
+          }
+        }
+
+        function currentSlide(n) {
+          clearTimeout(autoAdvanceTimeout);
+          showSlides((slideIndex = n));
+          startAutoAdvance();
+        }
+
+        function showSlides(n) {
+          let slides = document.getElementsByClassName("slide-card");
+          let dots = document.getElementsByClassName("dot");
+
+          if (n > slides.length) slideIndex = 1;
+          if (n < 1) slideIndex = slides.length;
+
+          // Hide all slides
+          for (let slide of slides) {
+            slide.style.display = "none";
+          }
+
+          // Remove active class from all dots
+          for (let dot of dots) {
+            dot.classList.remove("active");
+          }
+
+          // Show current slide and activate dot
+          slides[slideIndex - 1].style.display = "block";
+          dots[slideIndex - 1].classList.add("active");
+        }
+
+        function startAutoAdvance() {
+          autoAdvanceTimeout = setTimeout(() => {
+            slideIndex++;
+            showSlides(slideIndex);
+            startAutoAdvance();
+          }, 10000);
+        }
+
+        function nextSlide() {
+          clearTimeout(autoAdvanceTimeout);
+          showSlides((slideIndex += 1));
+          startAutoAdvance();
+        }
+
+        function previousSlide() {
+          clearTimeout(autoAdvanceTimeout);
+          showSlides((slideIndex -= 1));
+          startAutoAdvance();
+        }
+
+        // Initialize carousel
+        createPagination();
+        showSlides(slideIndex);
+        startAutoAdvance();
+      </script>
+
+      <!-- ===================about section================== -->
+      <section class="section abouts">
+        <div class="container">
+          <div class="column image-column">
+            <img
+              src="https://harvestepz.com/wp-content/uploads/2025/04/0A0A9158.jpg"
+              alt=""
+              class="about-img"
+            />
+          </div>
+          <div class="column text-column">
+            <div class="head">
+              <p class="sub-heading">
+                Your Trusted Partner In Premium Preservation
+              </p>
+            </div>
+            <p class="text-p">
+              We are a fully integrated/full spectrum Freeze Drying Facility. At
+              Freezedry Harvest, we utilize the most advanced technology in the
+              industry to ensure maximum nutrient retention, shelf life, and
+              product integrity. From toll drier services to tailored product
+              development, FDH helps you meet market demands with consistency
+              and care. Partner with us for scale-ready preservation that puts
+              quality first.
+            </p>
+
+            <div class="list">
+              <p>
+                <span
+                  >
+                  <i class="fa fa-check"></i>
+                    </span
+                >100% Natural
+              </p>
+              <p>
+                <span
+                  ><i class="fa fa-check"></i></span
+                >100% Traceable
+              </p>
+              <p>
+                <span
+                  ><i class="fa fa-check"></i></span
+                >Zero Additives
+              </p>
+              <p>
+                <span
+                  ><i class="fa fa-check"></i></span
+                >Zero Preservatives
+              </p>
+              <p>
+                <span
+                  ><i class="fa fa-check"></i></span
+                >Premium Quality
+              </p>
+              <p>
+                <span
+                  ><i class="fa fa-check"></i></span
+                >Sustainably Processed
+              </p>
+            </div>
+
+            <button onclick="window.location.href='/about'">
+              Discover More
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================product section================== -->
+      <section class="section productss">
+        <div class="container">
+          <div class="head">
+            <p class="sub-heading">What We Offer</p>
+            <p class="sub-head-text">
+              Responsibly sourced. Expertly preserved. We deliver premium
+              freeze-dried ingredients made from the freshest, highest-quality
+              produce.
+            </p>
+          </div>
+          <div class="grid">
+            <div class="card">
+              <img
+                src="https://harvestepz.com/wp-content/uploads/2025/04/0A0A7607.png"
+                alt=""
+              />
+              <h3>Freeze Dried Herbs</h3>
+              <p>
+                Aromatic herbs carefully preserved to retain potency, freshness,
+                and essential oils without compromise.
+              </p>
+              <a href="/products">Learn More</a>
+
+              <img
+                class="img-back"
+                src="https://harvestepz.com/wp-content/uploads/2025/04/0A0A9909.jpg"
+                alt=""
+              />
+            </div>
+
+            <div class="card">
+              <img
+                src="https://harvestepz.com/wp-content/uploads/2025/04/0A0A7336-scaled-2.png"
+                alt=""
+              />
+              <h3>Freeze Dried Condiments</h3>
+              <p>
+                Naturally sweet, nutrient-rich fruits—freeze-dried to preserve
+                flavor, color, and shelf life perfectly.
+              </p>
+              <a href="/products">Learn More</a>
+
+              <img
+                class="img-back"
+                src="https://harvestepz.com/wp-content/uploads/2025/04/0A0A7151.jpg"
+                alt=""
+              />
+            </div>
+
+            <div class="card">
+              <img
+                src="https://harvestepz.com/wp-content/uploads/2025/04/0A0A8579.png"
+                alt=""
+              />
+              <h3>Freeze Dried Vegetables</h3>
+              <p>
+                Crisp, clean vegetables freeze-dried at peak ripeness for
+                maximum nutrition and long-lasting quality.
+              </p>
+              <a href="/products">Learn More</a>
+
+              <img
+                class="img-back"
+                src="https://harvestepz.com/wp-content/uploads/2025/04/0A0A9973-1.jpg"
+                alt=""
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+      <script>
+        const cards = document.querySelectorAll(".productss .card");
+        const options = {
+          root: null,
+          rootMargin: "0px",
+          threshold: 0.1,
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("animate");
+              observer.unobserve(entry.target);
+            }
+          });
+        }, options);
+
+        cards.forEach((card) => {
+          observer.observe(card);
+        });
+      </script>
+
+      <!-- ===================product category section================== -->
+      <section class="section productss-categ">
+        <div class="container">
+          <div class="head">
+            <!-- <h2 class="heading">Our Services</h2> -->
+            <p class="sub-heading">Product Range</p>
+            <p class="sub-head-text">
+              Explore a selection of fruits, herbs, and vegetables - perfectly
+              preserved and ready for market.
+            </p>
+          </div>
+
+          <!-- Swiper Container -->
+          <div class="swiper">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <img
+                  src="https://harvestepz.com/wp-content/uploads/2025/03/0A0A7283.png"
+                  alt=""
+                />
+                <a href="/products">
+                  Thyme
+                  <span
+                    ><i class="fa fa-chevron-right" aria-hidden="true"></i
+                  ></span>
+                </a>
+              </div>
+              <div class="swiper-slide">
+                <img
+                  src="https://i0.wp.com/harvestepz.com/wp-content/uploads/2024/07/Chivesimg.jpg?resize=768%2C768&ssl=1"
+                  alt=""
+                />
+                <a href="/products">
+                  Chives
+                  <span
+                    ><i class="fa fa-chevron-right" aria-hidden="true"></i
+                  ></span>
+                </a>
+              </div>
+              <div class="swiper-slide">
+                <img
+                  src="https://harvestepz.com/wp-content/uploads/2025/04/0A0A7607.png"
+                  alt=""
+                />
+                <a href="/products">
+                  Basil
+                  <span
+                    ><i class="fa fa-chevron-right" aria-hidden="true"></i
+                  ></span>
+                </a>
+              </div>
+              <div class="swiper-slide">
+                <img
+                  src="https://i0.wp.com/harvestepz.com/wp-content/uploads/2024/07/Sage.png?w=534&ssl=1"
+                  alt=""
+                />
+                <a href="/products">
+                  Sage
+                  <span
+                    ><i class="fa fa-chevron-right" aria-hidden="true"></i
+                  ></span>
+                </a>
+              </div>
+              <div class="swiper-slide">
+                <img
+                  src="https://harvestepz.com/wp-content/uploads/2025/04/0A0A7233-1.png"
+                  alt=""
+                />
+                <a href="/products">
+                  Parsley
+                  <span
+                    ><i class="fa fa-chevron-right" aria-hidden="true"></i
+                  ></span>
+                </a>
+              </div>
+              <div class="swiper-slide">
+                <img
+                  src="https://i0.wp.com/harvestepz.com/wp-content/uploads/2024/07/fresh-mint-leaves-isolated-1-scaled.webp?resize=768%2C768&ssl=1"
+                  alt=""
+                />
+                <a href="/products">
+                  Mint
+                  <span
+                    ><i class="fa fa-chevron-right" aria-hidden="true"></i
+                  ></span>
+                </a>
+              </div>
+              <div class="swiper-slide">
+                <img
+                  src="https://harvestepz.com/wp-content/uploads/2025/03/0A0A8446.png"
+                  alt=""
+                />
+                <a href="/products">
+                  Lemon Grass
+                  <span
+                    ><i class="fa fa-chevron-right" aria-hidden="true"></i
+                  ></span>
+                </a>
+              </div>
+              <div class="swiper-slide">
+                <img
+                  src="https://harvestepz.com/wp-content/uploads/2024/07/rosemary.jpg"
+                  alt=""
+                />
+                <a href="/products">
+                  Rosemary
+                  <span
+                    ><i class="fa fa-chevron-right" aria-hidden="true"></i
+                  ></span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Pagination & Navigation -->
+            <!-- <div class="swiper-pagination"></div> -->
+            <div class="swiper-button-prev arrowss"></div>
+            <div class="swiper-button-next arrowss"></div>
+          </div>
+        </div>
+
+        <script src="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.js"></script>
+        <script>
+          const swiper = new Swiper(".swiper", {
+            loop: false, // No infinite looping
+            slidesPerView: 2, // Show 3 slides at a time on mobile
+            slidesPerGroup: 1, // Move only 1 slide per click
+            spaceBetween: 10, // Space between items
+            navigation: {
+              nextEl: ".swiper-button-next",
+              prevEl: ".swiper-button-prev",
+            }, // Arrows
+            pagination: { el: ".swiper-pagination", clickable: true }, // Dots below
+            grabCursor: true, // Mouse dragging enabled
+            freeMode: true, // Allows free scrolling
+            breakpoints: {
+              768: {
+                slidesPerView: 4, // Show 4 slides at a time on larger screens
+              },
+            },
+          });
+        </script>
+      </section>
+
+      <script>
+        const cardss = document.querySelectorAll(".servicess .grid .card");
+        const optionss = {
+          root: null,
+          rootMargin: "0px",
+          threshold: 0.1,
+        };
+
+        const observers = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("animate");
+              observer.unobserve(entry.target);
+            }
+          });
+        }, optionss);
+
+        cardss.forEach((card) => {
+          observers.observe(card);
+        });
+      </script>
+
+      <!-- ===================quality commitment section================== -->
+      <section class="section partners-new">
+        <div class="container">
+          <div class="head">
+            <p class="sub-heading">Quality Commitment</p>
+            <p class="sub-head-text">
+              Premium freeze-dried products with superior nutrition and <br />
+              natural flavor—freshness preserved in every bite!
+            </p>
+          </div>
+          <div class="swiper-partners">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <div class="card">
+                  <img
+                    src="https://harvestepz.com/wp-content/uploads/2025/10/images.png"
+                    alt=""
+                  />
+                </div>
+              </div>
+
+              <div class="swiper-slide">
+                <div class="card">
+                  <img
+                    src="https://harvestepz.com/wp-content/uploads/2025/10/images-1.png"
+                    alt=""
+                  />
+                </div>
+              </div>
+
+              <div class="swiper-slide">
+                <div class="card">
+                  <img
+                    src="https://static.wixstatic.com/media/188cdb_0a663e987dae4d80ae3587a8c313fcb0~mv2.gif"
+                    alt=""
+                  />
+                </div>
+              </div>
+
+              <div class="swiper-slide">
+                <div class="card">
+                  <img
+                    src="https://harvestepz.com/wp-content/uploads/2025/10/pngtree-all-natural-grunge-rubber-stamp-on-white-background-png-image_4756626.png"
+                    alt=""
+                  />
+                </div>
+              </div>
+
+              <div class="swiper-slide">
+                <div class="card">
+                  <img
+                    src="https://harvestepz.com/wp-content/uploads/2025/10/images.png"
+                    alt=""
+                  />
+                </div>
+              </div>
+
+              <div class="swiper-slide">
+                <div class="card">
+                  <img
+                    src="https://harvestepz.com/wp-content/uploads/2025/10/images-1.png"
+                    alt=""
+                  />
+                </div>
+              </div>
+
+              <div class="swiper-slide">
+                <div class="card">
+                  <img
+                    src="https://static.wixstatic.com/media/188cdb_0a663e987dae4d80ae3587a8c313fcb0~mv2.gif"
+                    alt=""
+                  />
+                </div>
+              </div>
+
+              <div class="swiper-slide">
+                <div class="card">
+                  <img
+                    src="https://harvestepz.com/wp-content/uploads/2025/10/pngtree-all-natural-grunge-rubber-stamp-on-white-background-png-image_4756626.png"
+                    alt=""
+                  />
+                </div>
+              </div>
+
+              <div class="swiper-slide">
+                <div class="card">
+                  <img
+                    src="https://harvestepz.com/wp-content/uploads/2025/10/pngtree-all-natural-grunge-rubber-stamp-on-white-background-png-image_4756626.png"
+                    alt=""
+                  />
+                </div>
+              </div>
+
+              <div class="swiper-slide">
+                <div class="card">
+                  <img
+                    src="https://harvestepz.com/wp-content/uploads/2025/10/images.png"
+                    alt=""
+                  />
+                </div>
+              </div>
+
+              <div class="swiper-slide">
+                <div class="card">
+                  <img
+                    src="https://harvestepz.com/wp-content/uploads/2025/10/images-1.png"
+                    alt=""
+                  />
+                </div>
+              </div>
+
+              <div class="swiper-slide">
+                <div class="card">
+                  <img
+                    src="https://static.wixstatic.com/media/188cdb_0a663e987dae4d80ae3587a8c313fcb0~mv2.gif"
+                    alt=""
+                  />
+                </div>
+              </div>
+
+              <div class="swiper-slide">
+                <div class="card">
+                  <img
+                    src="https://harvestepz.com/wp-content/uploads/2025/10/pngtree-all-natural-grunge-rubber-stamp-on-white-background-png-image_4756626.png"
+                    alt=""
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================services section================== -->
+      <section class="section servicess">
+        <div class="container">
+          <div class="head">
+            <!-- <h2 class="heading">Our Services</h2> -->
+            <p class="sub-heading">Our Services</p>
+            <p class="sub-head-text">
+              We’re committed to delivering freeze-dried products you can
+              trust—backed by international certifications and rigorous quality
+              control.
+            </p>
+          </div>
+          <div class="grid">
+            <div class="card">
+              <img
+                src="https://harvestepz.com/wp-content/uploads/2024/07/Product-family_-scaled.webp"
+                alt=""
+              />
+              <div class="text-content">
+                <div class="container">
+                  <div class="left">
+                    <!-- <img
+                      src="https://harvestepz.com/wp-content/uploads/2025/03/service_card_shape.png"
+                      alt=""
+                    /> -->
+                  </div>
+
+                  <div class="txt">
+                    <img
+                      src="https://harvestepz.com/wp-content/uploads/2025/03/service_card_3.webp"
+                      alt=""
+                    />
+                    <h3>Toll Drying</h3>
+                    <p>
+                      Outsource your freeze-drying to us—we handle your raw
+                      materials with precision and efficiency. High-capacity,
+                      food-safe processing and strict quality control protocols.
+                    </p>
+                    <a href="/services/#toll-drying" class="button"
+                      ><i class="fa fa-arrow-right" aria-hidden="true"></i
+                    ></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="card">
+              <img
+                src="https://harvestepz.com/wp-content/uploads/2024/07/Product-development45.jpg"
+                alt=""
+              />
+              <div class="text-content">
+                <div class="container">
+                  <div class="left">
+                    <!-- <img
+                      src="https://harvestepz.com/wp-content/uploads/2025/03/service_card_shape.png"
+                      alt=""
+                    /> -->
+                  </div>
+
+                  <div class="txt">
+                    <img
+                      src="https://harvestepz.com/wp-content/uploads/2025/03/service_card_1.webp"
+                      alt=""
+                    />
+                    <h3>White Label</h3>
+                    <p>
+                      Ready-to-brand freeze-dried products for fast, scalable
+                      market entry. Customizable formats, consistent quality,
+                      and compliant packaging—built for retail or export.
+                    </p>
+                    <a href="/services/#white-label" class="button"
+                      ><i class="fa fa-arrow-right" aria-hidden="true"></i
+                    ></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="card">
+              <img
+                src="https://harvestepz.com/wp-content/uploads/2024/07/Service-Freeze-dryer.jpg"
+                alt=""
+              />
+              <div class="text-content">
+                <div class="container">
+                  <div class="left">
+                    <!-- <img
+                      src="https://harvestepz.com/wp-content/uploads/2025/03/service_card_shape.png"
+                      alt=""
+                    /> -->
+                  </div>
+
+                  <div class="txt">
+                    <img
+                      src="https://harvestepz.com/wp-content/uploads/2025/03/service_card_2.webp"
+                      alt=""
+                    />
+                    <h3>New Product Development</h3>
+                    <p>
+                      Collaborate with our experts to turn your product idea
+                      into a freeze-dried success. From R&D to pilot runs, we
+                      guide innovation with technical insight and market
+                      readiness.
+                    </p>
+                    <a href="/services/#product-development" class="button"
+                      ><i class="fa fa-arrow-right" aria-hidden="true"></i
+                    ></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <script src="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.js"></script>
+      <script>
+        const swiperPartners = new Swiper(".swiper-partners", {
+          loop: true, // Enable infinite loop
+          slidesPerView: 4, // Show 6 slides at a time on desktop
+          spaceBetween: 1, // Space between items
+          autoplay: {
+            delay: 3000,
+            disableOnInteraction: false,
+          },
+          pagination: {
+            el: ".swiper-pagination",
+            clickable: true,
+          },
+          grabCursor: false, // Allows free scrolling
+          breakpoints: {
+            // Responsive breakpoints
+            768: {
+              slidesPerView: 4, // Show 3 slides at a time on mobile
+            },
+          },
+        });
+      </script>
+
+      <!-- ===================our story section================== -->
+      <section class="vid">
+        <div class="content">
+          <h2>Our Story</h2>
+          <p>
+            See Freeze-drying in action, hear what experts are saying about our
+            products and so much more.
+          </p>
+          <p>Experience the difference today!</p>
+
+          <div id="video-play" onclick="toggleOverlay()" class="play">
+            <div class="icon fa fa-play"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================our story video section================== -->
+      <div class="overlaysss" id="videoOverlay" onclick="toggleOverlay()">
+        <div class="close">
+          <i class="fa fa-times" aria-hidden="true"></i>
+        </div>
+        <div class="container" onclick="event.stopPropagation()">
+          <iframe
+            id="youtubeVideo"
+            src="https://www.youtube.com/embed/JaCtoD5_Ak4?si=9dAfbDCD8PJpLMge"
+            title="YouTube video player"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen
+          ></iframe>
+        </div>
+
+        <script>
+          function toggleOverlay() {
+            const overlayss = document.getElementById("videoOverlay");
+            const iframe = document.getElementById("youtubeVideo");
+            const iframeSrc = iframe.src;
+
+            console.log(overlayss);
+
+            if (overlayss.style.display === "flex") {
+              // Pause video when closing overlay
+              iframe.src = iframeSrc.replace("&autoplay=1", "");
+              overlayss.style.display = "none";
+            } else {
+              // Start playing when opening overlay
+              iframe.src = iframeSrc + "&autoplay=1";
+              overlayss.style.display = "flex";
+            }
+          }
+        </script>
+      </div>
+
+      <!-- ===================faq section================== -->
+      <section class="section faq">
+        <div class="container">
+          <div class="column img">
+            <img
+              src="https://i0.wp.com/harvestepz.com/wp-content/uploads/2024/09/partners.webp?resize=768%2C512&ssl=1"
+              alt=""
+            />
+          </div>
+          <div class="column content">
+            <h2 class="sub-heading">Frequently Asked Questions?</h2>
+
+            <div class="quizs">
+              <div class="quiz">
+                <h3 class="accordion" onclick="togglePanel(this)">
+                  What is freeze-drying?
+                  <span class="icon"
+                    ><i class="fa fa-eye" aria-hidden="true"></i
+                  ></span>
+                </h3>
+                <p class="panel">
+                  Freeze-drying is a dehydration process that removes moisture
+                  from food or other materials by freezing them and then using a
+                  vacuum to turn the ice into vapor, preserving the product's
+                  structure, flavor, and nutrients.
+                </p>
+              </div>
+
+              <div class="quiz">
+                <h3 class="accordion" onclick="togglePanel(this)">
+                  How long does freeze-dried food last?
+                  <span class="icon"
+                    ><i class="fa fa-eye" aria-hidden="true"></i
+                  ></span>
+                </h3>
+                <p class="panel">
+                  Properly stored freeze-dried food can last anywhere from
+                  <strong>10 to 25 years</strong>, depending on the packaging
+                  and storage conditions.
+                </p>
+              </div>
+
+              <div class="quiz">
+                <h3 class="accordion" onclick="togglePanel(this)">
+                  How should I store freeze-dried food?
+                  <span class="icon"
+                    ><i class="fa fa-eye" aria-hidden="true"></i
+                  ></span>
+                </h3>
+                <p class="panel">
+                  Store it in an airtight container or Mylar bag with oxygen
+                  absorbers in a cool, dry, and dark place. Properly stored, it
+                  can last for decades.
+                </p>
+              </div>
+
+              <div class="quiz">
+                <h3 class="accordion" onclick="togglePanel(this)">
+                  Do I need to refrigerate freeze-dried food?
+                  <span class="icon"
+                    ><i class="fa fa-eye" aria-hidden="true"></i
+                  ></span>
+                </h3>
+                <p class="panel">
+                  No, freeze-dried food does not require refrigeration as long
+                  as it is stored in a sealed container.
+                </p>
+              </div>
+
+              <div class="quiz">
+                <h3 class="accordion" onclick="togglePanel(this)">
+                  How do I rehydrate freeze-dried food?
+                  <span class="icon"
+                    ><i class="fa fa-eye" aria-hidden="true"></i
+                  ></span>
+                </h3>
+                <p class="panel">
+                  Simply add water to the food and let it sit for a few minutes
+                  until it absorbs the moisture and returns to its original
+                  texture. The amount of water and time needed depends on the
+                  type of food.
+                </p>
+              </div>
+            </div>
+
+            <script>
+              function togglePanel(element) {
+                const panels = document.querySelectorAll(".panel");
+                const icon = element.querySelector(".icon i");
+                const panel = element.nextElementSibling;
+
+                panels.forEach((p) => {
+                  if (p !== panel) {
+                    p.classList.remove("show");
+                    p.previousElementSibling
+                      .querySelector(".icon i")
+                      .classList.remove("fa-eye-slash");
+                    p.previousElementSibling
+                      .querySelector(".icon i")
+                      .classList.add("fa-eye");
+                  }
+                });
+
+                if (panel.classList.contains("show")) {
+                  panel.classList.remove("show");
+                  icon.classList.remove("fa-eye-slash");
+                  icon.classList.add("fa-eye");
+                } else {
+                  panel.classList.add("show");
+                  icon.classList.remove("fa-eye");
+                  icon.classList.add("fa-eye-slash");
+                }
+              }
+            </script>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================blog section================== -->
+      <section class="section blogss">
+        <div class="container">
+          <div class="head">
+            <!-- <h2 class="heading">Our Services</h2> -->
+            <p class="sub-heading">Our Blog Posts</p>
+            <p class="sub-head-text">
+              Premium freeze-dried products with superior nutrition and <br />
+              natural flavor—freshness preserved in every bite!
+            </p>
+          </div>
+
+          <div class="grid">
+            <div class="card">
+              <div class="image-wrapper">
+                <img
+                  src="https://harvestepz.com/wp-content/uploads/2024/07/Product-family_-scaled.webp"
+                  alt=""
+                />
+              </div>
+              <div class="content">
+                <h3>Benefits Of Freeze-Dry</h3>
+                <p>
+                  The generated Lorem Ipsum is therefore always free from
+                  repetition injected humour, or non-characteristic words etc.
+                </p>
+                <button>READ MORE</button>
+              </div>
+            </div>
+            <div class="card">
+              <div class="image-wrapper">
+                <img
+                  src="https://harvestepz.com/wp-content/uploads/2025/11/fresh-organic-green-herbs-wood-scaled.jpg"
+                  alt=""
+                />
+              </div>
+              <div class="content">
+                <h3>Benefits Of Freeze-Dry</h3>
+                <p>
+                  The generated Lorem Ipsum is therefore always free from
+                  repetition injected humour, or non-characteristic words etc.
+                </p>
+                <button>READ MORE</button>
+              </div>
+            </div>
+            <div class="card">
+              <div class="image-wrapper">
+                <img
+                  src="https://harvestepz.com/wp-content/uploads/2025/11/organic-herbs-spices-wooden-bowl-generated-by-ai-scaled.jpg"
+                  alt=""
+                />
+              </div>
+              <div class="content">
+                <h3>Benefits Of Freeze-Dry</h3>
+                <p>
+                  The generated Lorem Ipsum is therefore always free from
+                  repetition injected humour, or non-characteristic words etc.
+                </p>
+                <button>READ MORE</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <script>
+        const cardsss = document.querySelectorAll(".blogss .grid .card");
+        const optionsss = {
+          root: null,
+          rootMargin: "0px",
+          threshold: 0.1,
+        };
+
+        const observerss = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("animate");
+              observer.unobserve(entry.target);
+            }
+          });
+        }, optionsss);
+
+        cardsss.forEach((card) => {
+          observerss.observe(card);
+        });
+      </script>
+
+      <!-- ===================contact section================== -->
+      <section class="contactss">
+        <div class="column form-container">
+          <form id="contactForm">
+            <h2>GET<span> IN TOUCH</span></h2>
+            <label for="name">Name:</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              required
+              placeholder="Your Name"
+            />
+
+            <label for="email">Email:</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              required
+              placeholder="Your Email"
+            />
+
+            <label for="subject">Subject:</label>
+            <input
+              type="text"
+              id="subject"
+              name="subject"
+              required
+              placeholder="Subject"
+            />
+
+            <label for="message">Message:</label>
+            <textarea
+              id="message"
+              name="message"
+              required
+              placeholder="Your Message"
+            ></textarea>
+
+            <button type="submit">Send Message</button>
+          </form>
+        </div>
+        <div class="column map-container">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d18866.410891901738!2d36.41682592098148!3d-0.6878057803246562!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e1!3m2!1sen!2ske!4v1741952270984!5m2!1sen!2ske"
+            width="600"
+            height="450"
+            style="border: 0"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+      </section>
+
+      <!-- ===================back to top button================== -->
+      <style>
+        #back-to-top {
+          display: none;
+          position: fixed;
+          bottom: 20px;
+          right: 20px;
+          background-color: var(--primary-color);
+          border: 1px solid var(--primary-color);
+          color: white;
+          border: none;
+          border-radius: 50px;
+
+          height: 50px;
+          width: 50px;
+          display: flex;
+          padding: 0px;
+          justify-content: center;
+          align-items: center;
+          cursor: pointer;
+          z-index: 1000;
+          transition: 0.3s ease;
+        }
+
+        #back-to-top:hover {
+          background-color: #fff;
+          color: var(--primary-color);
+          border: 1px solid var(--primary-color);
+        }
+      </style>
+
+      <button id="back-to-top">↑</button>
+
+      <script>
+        const backToTopButton = document.getElementById("back-to-top");
+
+        window.addEventListener("scroll", () => {
+          if (
+            document.body.scrollTop > 200 ||
+            document.documentElement.scrollTop > 200
+          ) {
+            backToTopButton.style.display = "block";
+          } else {
+            backToTopButton.style.display = "none";
+          }
+        });
+
+        backToTopButton.addEventListener("click", () => {
+          window.scrollTo({
+            top: 0,
+            behavior: "smooth",
+          });
+        });
+      </script>
+
+      <div>
+        <custom-component></custom-component>
+      </div>
+
+      <script>
+        class CustomComponent extends HTMLElement {
+          connectedCallback() {
+            fetch("../footer.html")
+              .then((response) => response.text())
+              .then((html) => {
+                this.innerHTML = html;
+              });
+          }
+        }
+        customElements.define("custom-component", CustomComponent);
+      </script>
+    </main>
+  </body>
+</html>
+
+
+<style>
+   :root {
+      --primary-color: #045d42;
+      --secondary-color: #045d42;
+      --white-color: #fff;
+      --black-color: #000;
+      --gray-color: #808080;
+    }
+    
+    *,
+    body,
+    nav,
+    div,
+    section,
+    h1,
+    h2,
+    h3,
+    h4,
+    p {
+      padding: 0;
+      margin: 0;
+    }
+    
+    body {
+      font-family: "Roboto Flex";
+    
+      height: auto;
+    
+      background-color: #fff;
+      /* color: var(--primary-color); */
+    
+      position: relative;
+    }
+    
+    main {
+      overflow: hidden;
+      position: relative;
+    
+      height: 100%;
+      width: 100%;
+    }
+    
+    a {
+      text-decoration: none;
+      color: #fff;
+    }
+    
+    /* button {
+      background-color: var(--primary-color);
+      border: 0;
+      font-size: 1.4rem;
+      color: white;
+      padding: 0.8rem 1.5rem;
+      border-radius: 5px;
+    
+      border: 1px solid var(--primary-color);
+      cursor: pointer;
+      transition: 0.8s ease;
+    }
+    
+    button:hover {
+      background-color: white;
+      color: var(--primary-color);
+      transition: 0.5s ease;
+    } */
+    
+    @media only screen and (max-width: 768px) {
+      h1,
+      h2,
+      h3,
+      p {
+        text-align: center;
+        width: 100%;
+      }
+    
+      .head .sub-heading {
+        text-align: center !important;
+        width: 100%;
+    
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    
+        font-size: 1.5rem !important;
+      }
+    
+      .sub-head-text {
+        text-align: center;
+        width: 100%;
+    
+        font-size: 1rem !important;
+      }
+    
+      h3 {
+        font-size: 1.2rem !important;
+      }
+    
+      p {
+        font-size: 1rem !important;
+      }
+    }
+    
+    button {
+      background-color: #ea992700;
+      border: 0;
+      font-size: 1.4rem;
+      color: white;
+      padding: 0.8rem 1.5rem;
+      border-radius: 50px;
+    
+      border: 1px solid var(--primary-color);
+      cursor: pointer;
+      transition: 0.8s ease;
+    
+      text-transform: uppercase !important;
+    }
+    
+    button:hover {
+      background-color: white;
+      color: var(--primary-color) !important;
+      transition: 0.5s ease;
+    }
+    
+    .k {
+      color: var(--primary-color);
+      color: #d2d7df;
+      color: #e7e9ee;
+      color: #e1e3e4;
+    }
+    
+    .heading {
+      font-size: 1.5rem;
+      font-weight: 500;
+      margin-bottom: 1rem;
+      text-align: center;
+    
+      color: var(--primary-color);
+    }
+    
+    .sub-heading {
+      text-align: center;
+      font-size: 2.8rem;
+      font-weight: 700;
+      margin-bottom: 1rem;
+      color: #161616;
+    
+      text-transform: uppercase !important;
+    }
+    
+    .sub-head-text {
+      text-align: center;
+      font-size: 1.4rem;
+      padding-bottom: 1rem;
+      max-width: 800px;
+    }
+    
+    .section {
+      width: 100%;
+      height: 100%;
+    
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    
+      background-color: white;
+    }
+    
+    .section .container {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    
+      width: 90%;
+      max-width: 1200px;
+      height: 100%;
+    }
+    
+    @media only screen and (max-width: 768px) {
+      button {
+        font-size: 0.8rem !important;
+      }
+    
+      .section .container {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    
+        width: 95%;
+        max-width: 1200px;
+        height: 100%;
+      }
+    
+      .heading {
+        font-size: 1.5rem !important;
+        font-weight: 500;
+        margin-bottom: 0.5rem;
+        text-align: start !important;
+        width: 100%;
+    
+        color: var(--primary-color);
+      }
+    
+      .sub-heading {
+        font-size: 1.6rem !important;
+        font-weight: 700;
+        margin-bottom: 1rem;
+        color: #292929;
+        text-align: start !important;
+        width: 100%;
+      }
+    
+      button {
+        background-color: var(--primary-color);
+        border: 0;
+        font-weight: 400;
+        font-size: 1.2rem !important;
+        color: white;
+        padding: 0.8rem 1.4rem;
+        border-radius: 30px;
+    
+        border: 1px solid var(--primary-color);
+        cursor: pointer;
+        transition: 0.8s ease;
+      }
+    }
+    
+    /* --------------------------------------------- */
+    .header {
+      height: 100%;
+      width: 100%;
+    
+      position: relative;
+      z-index: 5000;
+    }
+    
+    .header .socials {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 2rem;
+    
+      height: 2.5rem;
+    
+      background-color: #051416;
+    
+      width: 100%;
+    }
+    
+    .header .socials .container {
+      display: flex;
+      justify-content: space-between;
+      gap: 2rem;
+      height: 100%;
+    
+      width: 90%;
+      max-width: 1400px;
+    }
+    
+    .header .socials .container .col1 {
+      height: 100%;
+      width: auto;
+    
+      display: flex;
+      gap: 1rem;
+      justify-content: space-between;
+      align-items: center;
+    }
+    
+    .header .socials .container .col2 {
+      height: 100%;
+      width: auto;
+    
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    
+    .header .socials .container .col .media {
+      width: 100%;
+      display: flex;
+      flex-direction: row;
+      justify-content: flex-end;
+      align-items: center;
+    
+      margin-left: auto;
+    
+      gap: 1rem;
+    }
+    
+    .header .socials .container .col .media div a {
+      color: white;
+      font-size: 1rem;
+    }
+    
+    .header .socials .sect {
+      height: auto;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #fff;
+      font-weight: 300;
+      font-size: 0.8rem;
+    
+      padding-right: 1rem;
+    
+      gap: 0.5rem;
+    }
+    
+    .header .socials .sect1 {
+      border-right: 2px solid white;
+    }
+    
+    .header .socials .sect i {
+      color: #fff;
+      font-size: 1rem;
+    }
+    
+    /* ------ */
+    .navbar {
+      position: fixed;
+      height: 5rem;
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      transition: All 0.3s ease;
+      z-index: 1000;
+    
+      /* background-color: rgba(27, 20, 20, 0); */
+      background-color: white;
+    
+      box-sizing: border-box;
+    }
+    
+    .navbar .container {
+      height: 100%;
+      max-width: 1400px;
+      width: 90%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    
+    .navbar.scrolled {
+      background: #ffffff;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    
+      transform: translateY(-7.5rem);
+    
+      transition: 0.2s ease;
+    }
+    
+    .navbar.show {
+      display: flex;
+      transform: translateY(-2.5rem);
+    
+      transition: 0.2s ease;
+    }
+    
+    .logo {
+      width: auto;
+      height: 100%;
+    
+      display: flex;
+      align-items: center;
+    }
+    
+    .logo img {
+      height: 80%;
+      width: auto;
+    }
+    
+    .scrolled .logo {
+      color: #333333;
+    }
+    
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    
+    .nav-links a {
+      color: #0c0c0c;
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 0.9rem;
+      transition: color 0.3s ease;
+      text-transform: uppercase;
+    }
+    
+    .nav-links a:hover {
+      color: var(--primary-color);
+    }
+    
+    .scrolled .nav-links a {
+      color: #333333;
+    }
+    
+    .nav-links a.active {
+      color: var(--primary-color);
+    }
+    
+    .contact-btn {
+      padding: 0.8rem 2rem;
+      background: var(--primary-color);
+      border: 1px solid var(--primary-color);
+      color: #ffffff;
+      font-size: 1rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: 0.3s ease;
+      text-transform: uppercase;
+    }
+    
+    .contact-btn:hover a {
+      color: var(--primary-color);
+    }
+    
+    /* ------------------- */
+    
+    .mobile-toggle {
+      display: none;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 0.5rem;
+      color: black;
+    }
+    
+    @media only screen and (min-width: 768px) and (max-width: 1200px) {
+      .navbar {
+        position: fixed;
+        height: 5rem;
+        width: 100vw;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        transition: All 0.3s ease;
+        z-index: 1000;
+      }
+    
+      .navbar .logo {
+        height: 80%;
+      }
+    
+      .mobile-toggle {
+        display: block;
+      }
+    
+      .header .socials {
+        display: none;
+      }
+    
+      .nav-links {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: #ffffff;
+        padding: 1rem 1rem 3rem 1rem;
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+    
+        transition: 1s ease;
+        transform: translateY(-100%);
+    
+        z-index: -10;
+    
+        background-color: #ffffff;
+    
+        height: auto;
+      }
+    
+      .scrolled .nav-links a {
+        color: #33333300;
+      }
+    
+      .scrolled .nav-links.active a {
+        color: #333333;
+      }
+    
+      .nav-links.active {
+        display: flex;
+        height: auto;
+        min-height: 40vh;
+    
+        transition: 1s ease;
+    
+        transform: translateY(0%);
+    
+        background-color: #ffffff;
+    
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 2rem;
+      }
+    
+      .navbar.scrolled .nav-links {
+        background: #ffffff;
+      }
+    
+      .nav-links a {
+        color: #0c0c0c00;
+      }
+    
+      .nav-links .active {
+        color: #00000000 !important;
+      }
+    
+      .nav-links.active .active {
+        color: var(--primary-color) !important;
+      }
+    
+      .nav-links.active a {
+        color: #333333;
+    
+        font-size: 1.25rem;
+      }
+    
+      .contact-btn {
+        display: none;
+      }
+    }
+    
+    @media (max-width: 768px) {
+      .navbar {
+        position: fixed;
+        height: 4rem;
+        width: 100vw;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        transition: All 0.3s ease;
+        z-index: 1000;
+      }
+    
+      .navbar .logo {
+        height: 80%;
+      }
+    
+      .mobile-toggle {
+        display: block;
+      }
+    
+      .header .socials {
+        display: none;
+      }
+    
+      .nav-links {
+        display: flex;
+        transition: 1s ease;
+        transform: translateY(-120%);
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: #ffffff;
+        padding: 1rem;
+        flex-direction: column;
+        align-items: center;
+        justify-content: start;
+        gap: 1rem;
+    
+        transition: 2s ease;
+    
+        z-index: -10;
+      }
+    
+      .nav-links.active {
+        display: flex;
+        height: auto;
+        transform: translateY(0%);
+    
+        min-height: 120vh;
+    
+        transition: 1.5s ease;
+    
+        padding-top: 40%;
+        box-sizing: border-box;
+      }
+    
+      .navbar.scrolled .nav-links {
+        background: #ffffff;
+      }
+    
+      .nav-links a {
+        color: #333333;
+      }
+    
+      .contact-btn {
+        display: none;
+      }
+    
+      .nav-links a {
+        color: #0c0c0c00;
+      }
+    
+      .nav-links .active {
+        color: #00000000 !important;
+      }
+    
+      .nav-links.active .active {
+        color: var(--primary-color) !important;
+      }
+    
+      .nav-links.active a {
+        color: #333333;
+    
+        font-size: 1rem;
+      }
+    }
+    
+    /*------.Hero/Layout Section Styles----- */
+    /* ---------------- */
+    .home {
+      overflow: hidden;
+      background-color: #e1e3e400;
+    
+      height: 100%;
+      width: 100%;
+    }
+    
+    .home .layout {
+      position: relative;
+    
+      width: 100vw;
+      height: 850px;
+      max-height: 110svh;
+      overflow: hidden;
+    
+      display: flex;
+    }
+    
+    .home .hero {
+      width: 100%;
+      height: 100%;
+      display: flex;
+    
+      position: relative;
+    }
+    
+    .home .hero .hero-image {
+      width: 100%;
+      height: 100%;
+    
+      object-fit: cover;
+      filter: brightness(60%);
+    
+      position: relative;
+    }
+    
+    @keyframes leafanimate {
+      0% {
+        transform: translateY(10rem);
+      }
+      100% {
+        transform: translate(0rem);
+      }
+    }
+    
+    /* -------------- */
+    
+    .home .slides {
+      width: 100%;
+      height: 100%;
+    
+      z-index: 0;
+    }
+    
+    .home .slide-card {
+      width: 100%;
+      height: 100%;
+      position: absolute;
+      top: 0;
+      left: 0;
+    
+      transition: transform 1.5s ease-in-out, opacity 2s ease;
+      z-index: 10;
+    
+      background-color: black;
+    
+      display: none;
+      z-index: 20;
+    
+      animation: animatehero 0.8s forwards;
+    }
+    
+    .home .slide-card::before {
+      position: absolute;
+      content: "";
+      top: 0;
+      left: 0;
+      height: 100%;
+      width: 100%;
+      background-color: var(--secondary-color) !important;
+      z-index: 50;
+      opacity: 0.35;
+      animation: animateheroshadow 1s forwards;
+    }
+    
+    .home .slide-card.slidecard2::after {
+      position: absolute;
+      content: "";
+      top: 0;
+      left: 0;
+      height: 100%;
+      width: 100%;
+      background-color: var(--secondary-color) !important;
+      z-index: 50;
+      opacity: 0.35;
+      animation: animateheroshadow 1s forwards;
+    }
+    
+    .home .slide-card3 {
+      background-color: var(--secondary-color);
+    }
+    
+    
+    .home .slide-card.active {
+      pointer-events: auto;
+      z-index: 20;
+    
+      display: block;
+    
+      position: relative;
+    }
+    
+    @keyframes animatehero {
+      0% {
+        filter: blur(0%);
+      }
+      100% {
+        filter: blur(100%);
+      }
+    }
+    
+    /* -------------------------- */
+    /* -------------- */
+    .home .slide-card .overlay-content {
+      position: absolute;
+      z-index: 100;
+    
+      color: white;
+      left: 0%;
+      bottom: 0%;
+      width: 100%;
+      height: 100%;
+    
+      transform: translate(0%, 0%);
+      padding: 0 7%;
+      box-sizing: border-box;
+    
+      display: flex;
+      flex-direction: row;
+      justify-content: center;
+      align-items: center;
+      width: auto;
+      gap: 2rem;
+      overflow: hidden;
+    
+      box-sizing: border-box;
+    }
+    
+    .home .slide-card2 .overlay-content::before {
+      position: absolute;
+      content: "";
+      top: 0;
+      left: 0;
+      height: 100%;
+      width: 100%;
+      background-color: var(--secondary-color) !important;
+      z-index: 50 !important;
+      opacity: 0.55;
+      animation: animateheroshadow 1s forwards;
+    }
+    
+    /* .home .slide-card1 .hero-image {
+      filter: brightness(80%);
+    } */
+    
+    .home .slide-card2 .overlay-content {
+      justify-content: flex-start;
+      align-items: center;
+    
+      padding: 0%;
+      padding-left: 7%;
+      right: 0;
+    }
+    
+    .home .slide-card3 .overlay-content {
+      justify-content: flex-start;
+      gap: 0;
+      padding: 0;
+      margin: 0;
+      background-color: var(--secondary-color);
+    }
+    
+    .home .slide-card .overlay-content .text-content {
+      width: 80%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 1.5rem;
+    
+      overflow: hidden;
+      margin-bottom: 0rem;
+      margin-top: 8rem;
+    
+      position: relative;
+      z-index: 100;
+    }
+    
+    .home .slide-card2 .overlay-content .text-content {
+      align-items: start;
+      justify-content: start;
+      width: 60%;
+      margin-top: 3rem;
+    }
+    
+    .home .slide-card3 .overlay-content .text-content {
+      align-items: start;
+      justify-content: start;
+      width: 55%;
+      margin-top: 3rem;
+    }
+    
+    .home .slide-card .overlay-content .image-overlay {
+      width: 45%;
+      height: 100%;
+    
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: start;
+      padding-top: 5%;
+    }
+    
+    .home .slide-card3 .overlay-content .image-overlay img {
+      width: 100%;
+      height: 500px;
+      max-height: 80vh;
+      object-fit: contain;
+    
+      display: block;
+    }
+    
+    .home .slide-card2 .overlay-content .image-overlay {
+      width: 100%;
+      height: 100%;
+    
+      position: absolute;
+      right: 0;
+      top: 0;
+    
+      display: block;
+      justify-content: center;
+      align-items: flex-start;
+    
+      padding: 0;
+      margin: 0;
+    
+    
+      z-index: 10 !important;
+    
+      filter: brightness(85%);
+    }
+    
+    .home .slide-card2 .overlay-content .image-overlay .image-overlay2 {
+      height: 100%;
+      width: 100%;
+      object-fit: cover;
+      max-height: 100%;
+    
+      padding: 0;
+      margin: 0;
+    }
+    
+    .home .slide-card .btn-wrap {
+      width: auto;
+      display: flex;
+      justify-content: flex-start;
+      align-items: flex-start;
+      animation: moveButton 2s alternate;
+    }
+    
+    .home .slide-card3 .btn-wrap {
+      width: 100%;
+      display: flex;
+      justify-content: flex-start;
+      align-items: flex-start;
+    }
+    
+    .home .slide-card .text-content p {
+      width: 70%;
+      font-size: 1.4rem;
+      text-align: center;
+      animation: moveText1 2s alternate;
+    }
+    
+    .home .slide-card .text-content h1 {
+      font-size: 3.8rem;
+      width: 100%;
+      text-transform: uppercase;
+      animation: moveText 2s alternate;
+      text-align: center;
+    
+      overflow: hidden;
+    }
+    
+    .home .slide-card .text-content h1 span {
+      font-weight: 100;
+    }
+    
+    .home .slide-card2 .text-content h1 {
+      font-size: 3.8rem;
+      width: 100%;
+      text-transform: uppercase;
+      animation: moveText 2s alternate;
+      text-align: start;
+    
+      overflow: hidden;
+    }
+    
+    .home .slide-card2 .text-content p {
+      width: 100%;
+      font-size: 1.4rem;
+      text-align: start;
+      animation: moveText1 2s alternate;
+    }
+    
+    .home .slide-card3 .text-content p {
+      width: 100%;
+      font-size: 1.4rem;
+      text-align: start;
+      animation: moveText1 2s alternate;
+    }
+    
+    .home .slide-card3 .text-content h1 {
+      font-size: 3.8rem;
+      width: 100%;
+      text-transform: uppercase;
+      animation: moveText 2s alternate;
+      text-align: start;
+    
+      overflow: hidden;
+    }
+    
+    .home .slide-card .text-content button {
+      width: auto;
+      background-color: var(--white-color);
+      color: var(--primary-color) !important;
+      border: 1px solid var(--white-color);
+      transition: 0.3s ease;
+      font-weight: 400;
+    }
+    
+    .home .slide-card .text-content button:hover {
+      background-color: var(--primary-color);
+      color: var(--white-color) !important;
+    }
+    
+    .home .slide-card .text-content button span {
+      padding-left: 0.25rem;
+    }
+    
+    @keyframes moveText1 {
+      0% {
+        transform: translateY(20rem);
+      }
+      100% {
+        transform: translateY(0px);
+      }
+    }
+    
+    @keyframes moveText {
+      0% {
+        transform: translateY(20rem);
+      }
+      100% {
+        transform: translateY(0px);
+      }
+    }
+    
+    @keyframes moveButton {
+      0% {
+        transform: translateY(20rem);
+      }
+      100% {
+        transform: translateY(0px);
+      }
+    }
+    
+    @media only screen and (min-width: 1400px) {
+      .home .slide-card .overlay-content {
+        padding: 0 10%;
+      }
+    
+      .home .slide-card .text-content h1 {
+        font-size: 4rem;
+        width: 100%;
+        text-transform: uppercase;
+        animation: moveText 2s alternate;
+    
+        overflow: hidden;
+      }
+    }
+    
+    .arrow {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background-color: rgba(255, 255, 255, 0.7);
+      border: none;
+      cursor: pointer;
+      padding: 0rem;
+    
+      height: 50px;
+      width: 50px;
+      border-radius: 100%;
+      z-index: 15;
+      color: var(--primary-color);
+    }
+    
+    .arrow.left {
+      left: 1rem;
+    }
+    
+    .arrow.right {
+      right: 2rem;
+    }
+    
+    .pagination {
+      position: absolute;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      gap: 0.5rem;
+      z-index: 100;
+      background-color: transparent;
+      height: auto;
+      width: auto;
+      padding: 10px;
+    }
+    
+    .dot {
+      width: 15px;
+      height: 15px;
+      border-radius: 50%;
+      background-color: rgba(255, 255, 255, 0.5);
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+    
+    .dot.active {
+      background-color: var(--primary-color);
+    }
+    
+    @media only screen and (min-width: 768px) and (max-width: 1200px) {
+      .home .slide-card .overlay-content {
+        padding: 0 5%;
+      }
+    
+      .arrow {
+        display: none;
+      }
+    }
+    
+    @media only screen and (max-width: 768px) {
+      .arrow {
+        display: none;
+      }
+    
+      .home .layout {
+        position: relative;
+    
+        width: 100vw;
+        height: 70svh;
+        max-height: 90vh;
+        overflow: hidden;
+    
+        display: flex;
+      }
+    
+      .home .slide-card .overlay-content {
+        position: absolute;
+        z-index: 50;
+    
+        color: white;
+        left: 0%;
+        bottom: 0%;
+        width: 100%;
+        height: 100%;
+    
+        transform: translate(0%, 0%);
+        padding: 0 2%;
+        box-sizing: border-box;
+    
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        width: auto;
+        gap: 1rem;
+        overflow: hidden;
+        background-color: rgba(255, 255, 255, 0.055);
+    
+        box-sizing: border-box;
+      }
+    
+      .home .slide-card .overlay-content .text-content {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 1.5rem;
+    
+        overflow: hidden;
+        margin-bottom: 0rem;
+        padding-top: 5vh;
+        margin: 0;
+    
+        height: auto;
+    
+        box-sizing: border-box;
+      }
+    
+      .home .slide-card .text-content p {
+        width: 100%;
+        font-size: 1rem;
+        text-align: center;
+        animation: moveText1 2s alternate;
+        height: auto;
+      }
+    
+      .home .slide-card .text-content h1 {
+        font-size: 1.8rem;
+        width: 100%;
+        text-transform: uppercase;
+        animation: moveText 2s alternate;
+        text-align: center;
+    
+        overflow: hidden;
+    
+        height: auto;
+      }
+    
+      .home .slide-card3 .overlay-content .image-overlay img {
+        width: 100%;
+        height: auto;
+        max-height: 100%;
+        object-fit: contain;
+      }
+    
+      .home .slide-card2 .overlay-content .image-overlay {
+        width: 100vw;
+        height: auto;
+    
+        position: absolute;
+        top: auto;
+        right: 0;
+        bottom: -1rem;
+    
+        display: block;
+        justify-content: end;
+        align-items: center;
+    
+        padding: 0;
+        margin: 0;
+      }
+    
+      .home .slide-card2 .overlay-content .image-overlay .image-overlay2 {
+        height: 70svh;
+        width: 100%;
+        object-fit: cover;
+        object-position: bottom;
+        max-height: 100%;
+    
+        padding: 0;
+        margin: 0;
+      }
+    
+      .home .slide-card2 .overlay-content {
+        justify-content: center;
+        align-items: center;
+      }
+    
+      .home .slide-card2 .overlay-content .text-content {
+        align-items: center;
+        justify-content: center;
+        width: 98%;
+        margin-top: 0rem;
+        margin-bottom: 3rem;
+      }
+    
+      .home .slide-card2 .overlay-content .text-content h1 {
+        text-align: center;
+      }
+    
+      .home .slide-card2 .overlay-content .text-content p {
+        text-align: center;
+      }
+    
+      .home .slide-card3 .overlay-content {
+        justify-content: center;
+        align-items: center;
+      }
+    
+      .home .slide-card3 {
+        position: relative;
+      }
+    
+      .home .slide-card3 .image-overlay {
+        position: absolute;
+        left: 0;
+        top: 0;
+    
+        height: 100%;
+        width: 100vw !important;
+    
+        max-height: 100%;
+      }
+    
+      .home .slide-card3 .overlay-content .text-content {
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        margin-top: 3rem;
+    
+        position: relative;
+        z-index: 100;
+      }
+    
+      .home .slide-card3 .overlay-content .text-content .btn-wrap {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+    
+      .home .slide-card3 .overlay-content .text-content button {
+        width: auto;
+      }
+    
+      .home .slide-card .text-content button {
+        width: auto;
+        font-size: 1rem !important;
+      }
+    }
+    
+    /* -------------------------- */
+    .abouts {
+      padding: 5rem 0;
+    }
+    
+    .abouts .container {
+      display: flex;
+      flex-direction: row;
+      justify-content: center;
+      align-items: stretch;
+      height: auto;
+      max-height: 100%;
+      gap: 2rem;
+      box-sizing: border-box;
+    }
+    
+    .abouts .container .column.image-column {
+      width: 100%;
+      height: inherit;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: flex-start;
+      box-sizing: border-box;
+      overflow: hidden;
+    }
+    
+    .abouts .container .column.text-column {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: flex-start;
+      box-sizing: border-box;
+    }
+    
+    .abouts .container .column .about-img {
+      width: 100%;
+      height: 100%;
+      aspect-ratio: 1/1;
+      object-fit: cover;
+      position: relative;
+      z-index: 5;
+      border-radius: 5px;
+      transition: transform 0.3s ease;
+    }
+    
+    .abouts .container .column .about-img:hover {
+      transform: scale(1.2);
+      transition: transform 0.3s ease;
+    }
+    
+    .abouts .container .column .underlay {
+      position: absolute;
+      top: -2rem;
+      bottom: 0;
+      right: -5vw;
+      z-index: 0;
+      width: 50vw;
+    
+      height: 100%;
+      width: 55vw;
+    }
+    
+    .abouts .container .column .head h2 {
+      text-align: left;
+      text-transform: capitalize;
+    }
+    
+    .abouts .container .column .head p {
+      text-align: start;
+      text-transform: capitalize;
+    }
+    
+    .abouts .container .column .text-p {
+      font-size: 1.2rem;
+      line-height: 2rem;
+      padding-bottom: 1rem;
+    }
+    
+    .abouts .container .column .list {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0.5rem;
+      padding-bottom: 1.5rem;
+      padding-top: 0rem;
+    }
+    
+    .abouts .container .column .list p {
+      font-size: 1.2rem;
+      font-weight: 700;
+    
+      display: flex;
+      justify-content: start;
+      align-items: center;
+      padding-bottom: 0rem;
+      padding-right: 2rem;
+      line-height: normal;
+    }
+    
+    span img {
+      padding: 0;
+      padding-top: 0.5rem;
+      padding-right: 0.5rem;
+    }
+    
+    .abouts .container .column .list i {
+      width: 0.8rem;
+      height: 0.8rem;
+      color: #fff;
+      font-size: 0.8rem;
+      background-color: var(--primary-color);
+      border-radius: 50%;
+      padding: 0.25rem;
+      margin-right: 0.5rem;
+    }
+    
+    .abouts .container .column button {
+      font-size: 1.1rem;
+      font-size: 600;
+      color: #fff;
+      background-color: var(--primary-color);
+    }
+    
+    .abouts .container .column button:hover {
+      background-color: #fff;
+    }
+    
+    @media only screen and (max-width: 768px) {
+      .abouts .container .column img {
+        width: 100%;
+      }
+    
+      .abouts {
+        padding: 2rem 0;
+      }
+    
+      .abouts .container {
+        display: flex;
+        flex-direction: column-reverse;
+        gap: 3rem;
+      }
+    
+      .abouts .container .column {
+        justify-content: center;
+        align-items: center;
+      }
+    
+      .abouts .container .column .head h2 {
+        text-align: center;
+      }
+    
+      .abouts .container .column button {
+        font-size: 1rem !important;
+        font-size: 600;
+        color: #fff;
+        background-color: var(--primary-color);
+      }
+    }
+    
+    /* ----------------------- */
+    .productss {
+      padding: 5rem 0 4rem 0;
+      background-color: #f9f9f9;
+    }
+    
+    .productss .sub-head-text {
+      text-align: center;
+      font-size: 1.4rem;
+      padding-bottom: 2rem;
+    }
+    
+    .productss .grid {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 1rem;
+      margin-top: 6rem;
+    }
+    
+    .productss .grid .card {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      background-color: #fff;
+      /* background-color: #eaf5f380; */
+      box-shadow: 0 4px 5px rgba(0, 0, 0, 0.1);
+      padding: 5.5rem 2rem 3rem 2rem;
+    
+      position: relative;
+    
+      height: 100%;
+      min-height: 250px;
+      gap: 0.5rem;
+      border-radius: 5px;
+    
+      transition: 0.5s ease;
+    }
+    
+    .productss .grid .card img {
+      height: auto;
+      width: auto;
+      height: 270px;
+      object-fit: cover;
+    
+      position: absolute;
+      top: -130px;
+      z-index: 50;
+    
+      transition: 0.8s ease;
+    }
+    
+    .productss .grid .card .img-back {
+      position: absolute;
+      top: 0;
+      left: 0;
+      height: 100%;
+      width: 100%;
+      object-fit: cover;
+      border-radius: 5px;
+    
+      z-index: 10;
+      filter: brightness(50%);
+    
+      opacity: 0;
+      transition: opacity 0.8s ease;
+    }
+    
+    .productss .grid .card:hover .img-back {
+      opacity: 1;
+    }
+    
+    .productss .grid .card:hover h3 {
+      color: #fff;
+      transition: color 0.5s ease;
+    }
+    
+    .productss .grid .card:hover p {
+      color: #fff;
+      transition: color 0.5s ease;
+    }
+    
+    .productss .grid .card.animate {
+      animation: card-scale 1s ease;
+    }
+    
+    @keyframes card-scale {
+      0% {
+        transform: scale(0.8) translateY(0px);
+      }
+      100% {
+        transform: scale(1) translateY(0px);
+      }
+    }
+    
+    .productss .grid .card h3 {
+      font-size: 1.5rem;
+      padding-top: 50px;
+    
+      position: relative;
+      z-index: 20;
+    }
+    
+    .productss .grid .card p {
+      font-size: 1.1rem;
+      text-align: center;
+      padding-bottom: 0.25rem;
+      font-weight: 400;
+      line-height: 1.5rem;
+    
+      position: relative;
+      z-index: 20;
+    }
+    
+    .productss .grid .card a {
+      color: var(--primary-color);
+      font-weight: 600;
+      font-size: 1.15rem;
+      border-bottom: 1px solid var(--primary-color);
+      padding-bottom: 0.25rem;
+      transition: 0.5s ease;
+    
+      position: relative;
+      z-index: 20;
+    }
+    
+    .productss .grid .card:hover a {
+      color: #fff;
+      border-bottom: 1px solid #fff;
+    }
+    
+    @media only screen and (max-width: 768px) {
+      .productss {
+        padding: 3rem 0 0rem 0;
+        background-color: #f9f9f9;
+      }
+    
+      .productss .grid {
+        flex-direction: column;
+        gap: 5rem;
+      }
+    
+      .productss .grid .card {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        background-color: #fff;
+        /* background-color: #eaf5f380; */
+        box-shadow: 0 4px 5px rgba(0, 0, 0, 0.1);
+        padding: 5.5rem 2rem 3rem 2rem;
+    
+        position: relative;
+    
+        height: 100%;
+        min-height: 200px;
+        gap: 0.5rem;
+        border-radius: 5px;
+    
+        transition: 0.5s ease;
+    
+        margin-bottom: 4rem;
+      }
+    }
+    
+    /* --------------------------------------------- */
+    
+    .servicess {
+      padding: 7rem 0 12rem 0;
+      background-color: #f5f5f5;
+    }
+    
+    .servicess .sub-head-text {
+      text-align: center;
+      font-size: 1.4rem;
+      padding-bottom: 3rem;
+    }
+    
+    .servicess .grid {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 1rem;
+      margin-top: 0rem;
+    
+      box-sizing: border-box;
+    }
+    
+    .servicess .grid .card {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      box-shadow: 0 4px 5px rgba(0, 0, 0, 0.1);
+      padding: 0;
+      margin: 0;
+    
+      position: relative;
+    
+      height: 300px;
+      width: 100%;
+      gap: 0.5rem;
+    
+      box-sizing: border-box;
+      border-radius: 20px;
+    }
+    
+    .servicess .grid .card.animate {
+      animation: card-scale 1.2s ease;
+    }
+    
+    .servicess .grid .card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 20px;
+    }
+    
+    .servicess .grid .card .text-content {
+      position: absolute;
+      left: 0%;
+      top: 3rem;
+    
+      width: 100%;
+      min-width: 100%;
+    
+      height: 230px;
+    }
+    
+    .servicess .grid .card .text-content .container {
+      width: 100%;
+      position: relative;
+    }
+    
+    .servicess .grid .card .text-content .container .left {
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+      top: 50%;
+      height: 100%;
+      width: 90%;
+      background-color: #fff;
+      border-radius: 10px;
+    
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      z-index: 10;
+    }
+    
+    .servicess .grid .card .text-content .txt {
+      position: absolute;
+      bottom: 0;
+      left: 0%;
+      height: 120%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding-top: 100%;
+      box-sizing: border-box;
+      z-index: 20;
+    }
+    
+    .servicess .grid .card .text-content .txt img {
+      height: 100px;
+      width: 100px;
+    
+      position: absolute;
+      top: 48%;
+      vector-effect: 0;
+      border-radius: 100%;
+    
+      border: 5px solid #fff;
+      padding: 5px;
+    
+      box-sizing: border-box;
+      z-index: 20;
+    }
+    
+    .servicess .grid .card .text-content h3 {
+      text-align: center;
+      font-size: 1.4rem;
+      color: var(--secondary-color);
+    
+      padding-top: 50px;
+    }
+    
+    .servicess .grid .card .text-content p {
+      text-align: center;
+      font-size: 1.1rem;
+      padding: 0 3rem;
+      padding-top: 0.5rem;
+      padding-bottom: 80px;
+    
+      color: #333333d2;
+      box-sizing: border-box;
+    }
+    
+    .servicess .grid .card .text-content a {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 50px !important;
+      height: 50px !important;
+      background: var(--primary-color);
+      border: 1px solid var(--primary-color);
+      color: white;
+      font-size: 1.2rem;
+      font-weight: 100;
+      border-radius: 50%;
+      text-decoration: none;
+      margin: 0;
+      transition: 0.5s ease;
+    
+      position: absolute;
+      bottom: -35%;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+    
+    .servicess .grid .card .text-content a:hover {
+      background-color: #fff;
+      color: var(--primary-color);
+    }
+    
+    @media only screen and (max-width: 768px) {
+      .servicess {
+        padding: 3rem 0 8rem 0;
+        background-color: #f5f5f5;
+      }
+    
+      .servicess .grid {
+        flex-direction: column;
+        gap: 8rem;
+      }
+    
+      .servicess .grid .card .text-content {
+        position: absolute;
+        left: 0%;
+        top: 0rem;
+    
+        width: 100%;
+        min-width: 100%;
+    
+        height: 230px;
+      }
+    
+      .servicess .grid .card {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        box-shadow: 0 4px 5px rgba(0, 0, 0, 0.1);
+        padding: 0;
+        margin: 0;
+    
+        position: relative;
+    
+        height: 250px;
+        width: 100%;
+        gap: 0.5rem;
+    
+        box-sizing: border-box;
+        border-radius: 20px;
+      }
+    }
+    
+    /* -------------------------------------------------------
+    .fruits{
+      width: 100%;
+      height: 480px;
+    
+      display: flex;
+      background-color: var(--secondary-color);
+    
+      position: relative;
+    }
+    
+    .logo-5{
+      position: absolute;
+      top: -0px;
+      left: 50%;
+      transform: translateX(-50%);
+      height: 120px;
+      width: auto;
+    }
+    
+    .fruits .card{
+      display: flex;
+      width: 100%;
+    }
+    
+    .fruits .card .column{
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: start;
+    }
+    
+    .fruits .card .column img{
+      height: 100%;
+      width: 100%;
+      object-fit: cover;
+    }
+    
+    .fruits .card .column h2{
+      text-align: start;
+      font-size: 2.5rem;
+      padding: 0 0%;
+      color: var(--primary-color);
+      width: 100%;
+      text-transform: uppercase;
+    }
+    
+    .fruits .card .column p{
+      text-align: start;
+      font-size: 1.4rem;
+      padding: 0 0%;
+      color: #fff;
+      padding-top: 0.5rem;
+      padding-bottom: 1rem;
+      box-sizing: border-box;
+      width: 100%;
+    }
+    
+    .fruits .card .column.right{
+      width: 90%;
+    }
+    
+    .fruits .card .column.two h2{
+      padding-right: 0rem;
+      padding-left: 2rem;
+    }
+    
+    .fruits .card .column.two p{
+      padding-right: 0rem;
+      padding-left: 2rem;
+    }
+    
+    .fruits .card .column.one button{
+      background-color: var(--primary-color);
+      font-size: 1.1rem;
+    }
+    
+    .fruits .card .column.one button:hover{
+      color: var(--primary-color);
+      background-color: #00000000;
+    }
+    
+    .fruits .card .column.two button{
+      font-size: 1.1rem;
+      margin-left: 2rem;
+    }
+    
+    .fruits .card .column.two button:hover{
+      background-color: var(--primary-color);
+      color: #fff !important;
+    } */
+    
+    /* ------------------------------------------------------ */
+    
+    .productss-categ {
+      padding: 5rem 0 5rem 0;
+      background-color: #f6f6f6;
+    }
+    
+    .productss-categ .sub-head-text {
+      text-align: center;
+      font-size: 1.4rem;
+      padding-bottom: 2rem;
+    }
+    
+    .swiper {
+      width: 100%;
+      max-width: 1400px;
+      height: auto;
+    }
+    
+    .swiper-slide {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: rgba(255, 255, 255, 0);
+      color: white;
+      font-size: 20px;
+      font-weight: bold;
+      height: 300px;
+      border-radius: 8px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+      margin: 2rem 0;
+      padding-bottom: 2rem;
+    
+      box-sizing: border-box;
+    }
+    
+    .productss-categ .swiper .swiper-slide img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 20px;
+      pointer-events: none;
+    }
+    
+    .productss-categ .swiper .swiper-slide a {
+      color: #000;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding-top: 1rem;
+      user-select: none;
+    
+      font-size: 1.2rem;
+    
+      pointer-events: visible;
+      cursor: pointer;
+      transition: 0.4s ease;
+    }
+    
+    .productss-categ .swiper .swiper-slide a:hover {
+      color: var(--primary-color);
+    }
+    
+    .productss-categ .swiper .swiper-slide a i {
+      color: var(--primary-color);
+      font-size: 1rem;
+      padding-left: 0.5rem;
+    }
+    
+    .productss-categ .swiper .arrowss {
+      color: var(--secondary-color);
+      font-size: 1.5rem;
+      height: 50px !important;
+    }
+    
+    @media only screen and (max-width: 768px) {
+      .productss-categ {
+        padding: 4rem 0 0rem 0;
+        /* padding-left: 0.5rem;
+        padding-right: 0.5rem; */
+    
+        box-sizing: border-box;
+      }
+    
+      .productss-categ .sub-head-text {
+        text-align: center;
+        font-size: 1.4rem;
+        padding-bottom: 2rem;
+        width: 100%;
+      }
+    
+      .swiper {
+        width: 100%;
+        max-width: 1400px;
+        height: auto;
+    
+        padding: 0;
+        margin: 0rem;
+        box-sizing: border-box;
+      }
+    
+      .swiper-slide {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: rgba(255, 255, 255, 0);
+        color: white;
+        font-size: 20px;
+        font-weight: bold;
+        height: 300px;
+        border-radius: 8px;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.192);
+        margin: 1rem 0;
+        padding-bottom: 1rem;
+    
+        box-sizing: border-box;
+      }
+    }
+    
+    /* ----------------------------------- */
+    .vid {
+      background-image: url("https://i0.wp.com/harvestepz.com/wp-content/uploads/2024/09/partners.webp?resize=768%2C512&ssl=1");
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      width: 100%;
+      height: 550px;
+      max-height: 50vh;
+      min-height: 400px;
+      position: relative;
+    
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    
+    .vid::after {
+      background-color: var(--primary-color);
+      opacity: 50%;
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      height: 100%;
+      width: 100%;
+    }
+    
+    .vid .content {
+      position: relative;
+      z-index: 10;
+      color: #fff;
+    
+      max-width: 800px;
+      width: 100%;
+      height: 100%;
+      margin: 0 auto;
+      padding: 0 1rem;
+      box-sizing: border-box;
+    
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding-top: 1rem;
+    }
+    
+    .vid .content h2 {
+      color: #fff;
+      text-align: center;
+      font-size: 3.5rem;
+    }
+    
+    .vid .content p {
+      color: #fff;
+      text-align: center;
+      font-size: 1.5rem;
+      padding-top: 1rem;
+      padding-bottom: 0.5rem;
+    }
+    
+    .play {
+      position: relative;
+      width: 80px;
+      height: 80px;
+      background-color: var(--primary-color);
+    
+      z-index: 100;
+      margin: 1rem;
+    
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      border-radius: 100%;
+      text-decoration: none;
+    
+      cursor: pointer;
+    }
+    
+    .play .icon {
+      color: #fff !important;
+      position: relative;
+      font-size: 2rem;
+      padding: 0.2rem 0rem 0 0.25rem;
+      box-sizing: border-box;
+    }
+    
+    .play::after {
+      position: absolute;
+      content: "";
+      bottom: -7px;
+      top: -7px;
+      left: -7px;
+      right: -7px;
+      background-color: transparent;
+      border-radius: 50%;
+      border: 4px solid #fff;
+      margin: 0px;
+      opacity: 1;
+      transform-origin: center;
+      animation: anim 1.9s linear infinite;
+      z-index: 100;
+    }
+    
+    .play:hover {
+      background-color: var(--secondary-color);
+      transition: 0.2s ease;
+      z-index: 100;
+    }
+    
+    .play:hover .icon {
+      color: #82ab87;
+      transition: 0.5s ease;
+    }
+    
+    @keyframes anim {
+      0% {
+        margin: 0px;
+        opacity: 1;
+      }
+      50% {
+        margin: -20px;
+        opacity: 0;
+      }
+      100% {
+        margin: 0px;
+        opacity: 0;
+      }
+    }
+    
+    @media only screen and (max-width: 768px) {
+      .vid {
+        height: 450px;
+      }
+    
+      .vid .content h2 {
+        color: #fff;
+        text-align: center;
+        font-size: 2.5rem;
+    
+        width: 90%;
+      }
+    
+      .vid .content p {
+        color: #fff;
+        text-align: center;
+        font-size: 1.5rem;
+        padding-top: 1rem;
+        padding-bottom: 1rem;
+        width: 90%;
+      }
+    
+      .play {
+        position: relative;
+        width: 70px;
+        height: 70px;
+        background-color: var(--primary-color);
+    
+        z-index: 100;
+        margin: 1rem;
+    
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-radius: 100%;
+        text-decoration: none;
+    
+        cursor: pointer;
+      }
+    }
+    
+    /* -----------------VIDEO POPUP------------------------ */
+    .overlaysss {
+      position: fixed;
+      top: 0;
+      left: 0;
+    
+      min-height: 100vh;
+      width: 100vw;
+    
+      background-color: #ffffff;
+    
+      z-index: 10000000;
+    
+      display: none;
+      justify-content: center;
+      align-items: center;
+    }
+    
+    .overlaysss .container {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    
+    .overlaysss .close {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      width: 50px;
+      height: 50px;
+      font-size: 2rem;
+      cursor: pointer;
+      transition: 1s ease;
+    
+      padding: 0;
+      margin: 0;
+      z-index: 10000001;
+    
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    
+    .overlaysss .close i {
+      transition: 0.5s ease;
+    }
+    
+    .overlaysss .close:hover i {
+      color: red;
+    }
+    
+    .overlaysss iframe {
+      height: 550px;
+      max-height: 90vh;
+      width: 950px;
+    }
+    
+    @media only screen and (max-width: 768px) {
+      .overlaysss {
+        position: fixed;
+        top: 0;
+        left: 0;
+    
+        height: 100vh;
+        width: 100vw;
+      }
+    
+      .overlaysss iframe {
+        height: 50vh;
+        width: 99vw;
+      }
+    }
+    
+    /* -------------------------- */
+    .testimonials {
+      padding: 5rem 0;
+      height: 100%;
+    
+      width: 100%;
+      background-color: #fbfbfb88;
+    }
+    
+    .testimonials .grid {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+    
+    .testimonials .grid .column1 {
+      width: 40%;
+      height: 100%;
+    }
+    
+    .testimonials .grid .column1 img {
+      width: 100%;
+      height: 470px;
+    
+      object-fit: cover;
+      border-radius: 20px 0px 0px 20px;
+    }
+    
+    .testimonials .grid .column2 {
+      width: 700px;
+      height: 470px;
+    
+      background-color: #33333307;
+      border-radius: 0px 20px 20px 0px;
+      position: relative;
+    }
+    
+    .testimonials .swiper-testimonials {
+      overflow: hidden;
+      position: relative;
+    }
+    
+    .testimonials .swiper-wrapper {
+      width: 600px;
+    }
+    
+    .testimonials .swiper-slide {
+      width: 100%;
+      height: auto;
+      box-shadow: none;
+    }
+    
+    .testimonials .grid .column2 .card {
+      width: 80%;
+      margin-top: 5%;
+    }
+    
+    .testimonials .grid .column2 .card p {
+      color: #333333;
+      font-size: 1.3rem;
+      line-height: 1.8rem;
+      font-weight: 400;
+    }
+    
+    .testimonials .grid .column2 .card p::before {
+      content: "❝";
+      font-size: 2rem;
+    }
+    
+    .testimonials .grid .column2 .card p::after {
+      content: "❞";
+      font-size: 2rem;
+    }
+    
+    .testimonials .grid .column2 .card h2 {
+      padding: 1rem 0;
+      color: var(--primary-color);
+      font-weight: 600;
+      font-size: 1.5rem;
+    }
+    
+    .testimonials .grid .column2 .card h3 {
+      color: #0e0e0e;
+      font-size: 1.2rem;
+    }
+    
+    .testimonials .quote {
+      width: 200px;
+      height: auto;
+    
+      position: absolute;
+      bottom: 10%;
+      right: 50px;
+    }
+    
+    .testimonials .swiper-pagination-test {
+      width: auto !important;
+      padding-left: 7rem;
+      z-index: 50;
+    }
+    
+    .testimonials .swiper-pagination-test span {
+      color: var(--primary-color) !important;
+    }
+    
+    .testimonials .button-wrap {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+    
+    .testimonials .arrows {
+      width: auto;
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    
+      position: absolute;
+      bottom: 10%;
+      left: 7%;
+    }
+    
+    .swiper-pagination-bullet {
+      height: 12px !important;
+      width: 12px !important;
+    }
+    
+    .swiper-pagination-bullet-active {
+      background: var(--primary-color) !important;
+    }
+    
+    .testimonials .arrows p {
+      background-color: var(--secondary-color);
+      border: 1px solid var(--secondary-color);
+      height: 50px;
+      width: 50px;
+      font-size: 1.4rem;
+      font-weight: 800;
+    
+      color: #fff;
+    
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    
+      border-radius: 50px;
+      cursor: pointer;
+      transition: 0.5s ease;
+      pointer-events: auto;
+      z-index: 50;
+    }
+    
+    .testimonials .arrows p:hover {
+      color: var(--primary-color);
+      border: 1px solid var(--primary-color);
+      background-color: #ffffff00;
+    }
+    
+    @media only screen and (max-width: 768px) {
+      .testimonials {
+        padding: 2.5rem 0;
+    
+        background-color: #fbfbfb;
+      }
+    
+      .testimonials .grid {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: center;
+        gap: 2rem;
+        margin-top: 2rem;
+      }
+    
+      .testimonials .grid .column1 {
+        width: 100%;
+        height: 100%;
+      }
+    
+      .testimonials .grid .column1 img {
+        height: 300px;
+        width: 100%;
+    
+        border-radius: 20px;
+      }
+    
+      .testimonials .grid .column2 {
+        width: 100%;
+        height: 550px;
+    
+        background-color: #33333307;
+        border-radius: 0px 20px 20px 0px;
+        position: relative;
+    
+        box-sizing: border-box;
+    
+        border-radius: 20px;
+      }
+    
+      .testimonials .swiper-wrapper {
+        width: 90vw;
+      }
+    
+      .testimonials .grid .column2 .card {
+        width: 95%;
+        margin-top: 5%;
+      }
+    
+      .testimonials .grid .column2 .card h2 {
+        padding: 1rem 0;
+        color: var(--primary-color);
+        font-weight: 600;
+        font-size: 1.5rem;
+        text-align: start;
+      }
+    
+      .testimonials .grid .column2 .card h3 {
+        color: #0e0e0e;
+        font-size: 1.2rem;
+        text-align: start;
+      }
+    
+      .testimonials .grid .column2 .card p {
+        color: #333333;
+        font-size: 1.3rem;
+        line-height: 1.8rem;
+        font-weight: 400;
+        text-align: start;
+      }
+    
+      .testimonials .quote {
+        width: 150px;
+        height: auto;
+    
+        position: absolute;
+        bottom: 20%;
+        right: 0px;
+      }
+    
+      .testimonials .arrows {
+        width: auto;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 1rem;
+    
+        position: absolute;
+        bottom: 10%;
+        left: 2.5%;
+      }
+    
+      .testimonials .button-wrap {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        width: 100%;
+        margin-bottom: 2.5rem;
+      }
+    
+      .testimonials .swiper-pagination-test {
+        width: auto !important;
+        padding-left: 35vw;
+        margin-bottom: -1rem;
+        z-index: 50;
+      }
+    }
+    
+    /* ----------------------- */
+    .section.faq {
+      background-color: #f5f5f5;
+      padding: 5rem 0;
+    }
+    
+    .section.faq .container {
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: center;
+    }
+    
+    .section.faq .column.img {
+      width: 40%;
+      height: 100%;
+    
+      display: flex;
+      flex-direction: column;
+    }
+    
+    .section.faq .column img {
+      width: 90%;
+      height: 500px;
+      object-fit: cover;
+    
+      border-radius: 10px;
+    }
+    
+    .section.faq .column.content {
+      width: 60%;
+      height: 500px;
+    }
+    
+    .section.faq .column.content h2 {
+      padding-bottom: 1rem;
+      text-align: start;
+    }
+    
+    .section.faq .column .quizs {
+      width: 100%;
+    }
+    
+    .section.faq .column .quizs .quiz {
+      height: auto;
+      background-color: white;
+      padding: 0rem 1.5rem;
+      margin-bottom: 1rem;
+      border-radius: 10px;
+      box-sizing: border-box;
+    
+      cursor: pointer;
+    
+      overflow: hidden;
+    }
+    
+    .section.faq .column .quizs .quiz h3 {
+      font-size: 1.2rem;
+      height: 40px;
+    
+      padding-top: 20px;
+    }
+    
+    .section.faq .column .quizs .quiz h3 span {
+      float: right;
+    }
+    
+    .section.faq .column .quizs .quiz h3 span i {
+      color: var(--primary-color);
+    }
+    
+    .panel {
+      font-size: 1.1rem;
+      font-weight: 400;
+      padding: 0rem 0;
+      line-height: 1.5rem;
+    
+      box-sizing: border-box;
+      border: 0;
+    
+      transition: 0.4s ease;
+    
+      height: 0;
+      margin-top: 0rem;
+    }
+    
+    .panel.show {
+      border-top: 1px solid #ccc;
+      height: 100px;
+      padding-top: 0.8rem;
+    }
+    
+    @media only screen and (max-width: 768px) {
+      .section.faq {
+        background-color: #f5f5f5;
+        padding: 5rem 0 2rem 0;
+      }
+    
+      .section.faq .container {
+        flex-direction: column;
+    
+        padding-bottom: 0rem;
+      }
+    
+      .section.faq .column.img {
+        width: 100%;
+      }
+    
+      .section.faq .column img {
+        width: 100%;
+        height: 300px;
+      }
+    
+      .section.faq .column.content {
+        width: 100%;
+        height: auto;
+    
+        padding-top: 2rem;
+      }
+    
+      .section.faq .column.content h2 {
+        text-align: center;
+        padding-bottom: 0rem;
+      }
+    
+      .section.faq .column .quizs .quiz {
+        height: auto;
+        background-color: white;
+        padding: 0rem 1rem;
+        margin-bottom: 1rem;
+        border-radius: 10px;
+        box-sizing: border-box;
+    
+        cursor: pointer;
+    
+        overflow: hidden;
+      }
+    
+      .section.faq .column .quizs .quiz h3 {
+        font-size: 1rem !important;
+        height: 60px;
+    
+        padding-top: 0px;
+        text-align: start;
+    
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+    
+      .panel.show {
+        border-top: 1px solid #ccc;
+        height: 200px;
+        padding-top: 0.8rem;
+      }
+    
+      .panel {
+        font-size: 1rem;
+        font-weight: 400;
+        padding: 0rem 0;
+        line-height: 1.5rem;
+    
+        box-sizing: border-box;
+        border: 0;
+    
+        transition: 0.4s ease;
+    
+        text-align: start;
+        margin-top: 0rem;
+      }
+    }
+    
+    /* ------------------------------ */
+    .contactss {
+      width: 100%;
+      height: 700px;
+    
+      display: flex;
+    
+      box-sizing: border-box;
+    }
+    
+    .contactss .column.form-container {
+      width: 40%;
+    }
+    
+    .contactss .column.map-container {
+      width: 60%;
+    }
+    
+    .contactss .column.map-container iframe {
+      width: 100%;
+      height: 100%;
+    }
+    
+    .form-container {
+      padding: 2rem;
+      background-color: #292929;
+      background-color: #0e0e0ef3;
+    
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: flex-end;
+    
+      box-sizing: border-box;
+    }
+    
+    #contactForm {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    
+      width: 450px;
+    
+      box-sizing: border-box;
+    }
+    
+    #contactForm h2 {
+      color: #fff;
+      font-size: 3rem;
+      font-weight: 600;
+    }
+    
+    #contactForm h2 span {
+      font-weight: 200;
+    }
+    
+    label {
+      font-weight: bold;
+      display: none;
+    }
+    
+    input,
+    textarea {
+      padding: 1rem 0;
+      border: 0;
+      border-bottom: 1px solid #ccc;
+      color: #f9f9f9;
+    
+      font-size: 1rem;
+      background-color: #00000000;
+      border-radius: 5px;
+      margin-bottom: 1rem;
+      padding-left: 0.5rem;
+      font-family: inherit;
+    
+      box-sizing: border-box;
+    }
+    
+    textarea {
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      padding: 0.5rem 1rem;
+      height: 80px;
+      margin-bottom: 0;
+    
+      box-sizing: border-box;
+    }
+    
+    input::placeholder,
+    textarea::placeholder {
+      color: #ffffffa9;
+    }
+    
+    input:focus,
+    textarea:focus {
+      outline: none;
+      border-bottom: 1px solid var(--primary-color);
+    }
+    
+    textarea:focus {
+      border: 1px solid var(--primary-color);
+    }
+    
+    .contactss button {
+      width: auto;
+      font-size: 1rem;
+    
+      margin-top: 1rem;
+      background-color: var(--primary-color);
+    }
+    
+    .contactss button:hover {
+      background-color: var(--primary-color) !important;
+      color: #fff !important;
+      opacity: 0.8 !important;
+    }
+    
+    @media only screen and (min-width: 768px) and (max-width: 1200px) {
+      #contactForm {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+    
+        width: auto;
+    
+        box-sizing: border-box;
+      }
+    
+      .contactss .column.form-container {
+        width: 100%;
+      }
+    
+      .contactss .column.map-container {
+        width: 100%;
+      }
+    }
+    
+    @media only screen and (max-width: 768px) {
+      .contactss {
+        width: 100%;
+        height: auto;
+        flex-direction: column;
+    
+        justify-content: center;
+        align-items: center;
+    
+        gap: 0rem;
+    
+        box-sizing: border-box;
+      }
+    
+      .contactss .column.form-container {
+        width: 100%;
+        box-sizing: border-box;
+    
+        padding: 2rem 0 4rem 0;
+    
+        box-sizing: border-box;
+        align-items: center;
+      }
+    
+      .contactss .column.map-container {
+        width: 100%;
+        display: flex;
+      }
+    
+      #contactForm {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+    
+        width: 90%;
+      }
+    
+      .contactss .column.map-container iframe {
+        width: 100%;
+        height: 500px;
+    
+        box-sizing: border-box;
+      }
+    
+      .contactss button {
+        width: auto;
+        font-size: 1rem !important;
+    
+        margin-top: 1rem;
+      }
+    
+      .contactss button:hover {
+        background-color: #036f5b00;
+        color: #fff;
+      }
+    }
+    
+    /* -------------------------- */
+    .partners-new {
+      padding: 4rem 0 3rem 0;
+      background-color: #ffffff !important;
+    }
+    
+    .partners-new .swiper-partners {
+      display: flex;
+      justify-content: center;
+      width: 100%;
+      overflow: hidden;
+    }
+    
+    .partners-new .swiper-wrapper {
+      width: 1200px;
+    }
+    
+    .partners-new .swiper-slide {
+      width: 150px;
+      box-shadow: none;
+    }
+    
+    .partners-new img {
+      height: 100px;
+      width: 100%;
+      object-fit: contain;
+    }
+    
+    @media only screen and (max-width: 768px) {
+      .partners-new {
+        padding: 2.5rem 0;
+      }
+    
+      .partners-new .swiper-wrapper {
+        width: 100vw;
+      }
+    
+      .partners-new .swiper-slide {
+        width: 100px;
+        padding: 0 1rem;
+        box-shadow: none;
+      }
+    
+      .partners-new img {
+        height: 100px;
+        width: 100%;
+        object-fit: contain;
+      }
+    }
+    
+    /* ------------------------------------------- */
+    
+    /* Nutritional Facts Styles */
+    .nutritional-facts {
+      background-color: var(--white);
+      border: 2px solid var(--black);
+      padding: 1rem 0;
+      font-family: Arial, sans-serif;
+      max-width: 100%;
+      width: 100%;
+      margin: 0 auto;
+    }
+    
+    .nutritional-header {
+      margin-bottom: 1rem;
+    }
+    
+    .item-codes {
+      display: flex;
+      justify-content: space-between;
+      background-color: transparent;
+      color: var(--white);
+      padding: 0rem;
+      border-radius: 2px;
+      border: 1px solid #cccc;
+      overflow: hidden;
+      box-sizing: border-box;
+    }
+    
+    .item-code-row {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      flex: 1;
+    }
+    
+    .item-code-row .label {
+      font-size: 0.8rem;
+      font-weight: bold;
+      margin-bottom: 0.25rem;
+      background-color: var(--secondary-color);
+      color: var(--white-color);
+      width: 100%;
+      padding: 0.5rem;
+      box-sizing: border-box;
+      text-align: center;
+    }
+    
+    .item-code-row .value {
+      font-size: 0.9rem;
+      font-weight: 600;
+      padding: 0.5rem;
+      background-color: #f9f9f9;
+      color: var(--black-color);
+      width: 100%;
+      box-sizing: border-box;
+      text-align: center;
+    }
+    
+    .nutritional-table {
+      margin-top: 1rem;
+    }
+    
+    .nutritional-row {
+      display: flex;
+      justify-content: flex-start;
+      align-items: center;
+      padding: 0.5rem 0;
+      border-bottom: 1px solid #e0e0e0;
+    }
+    
+    .nutritional-row.parent-nutrient {
+      margin-left: 0rem;
+    }
+    
+    .nutritional-row.child-nutrient {
+      margin-left: 1rem;
+    }
+    
+    .nutritional-row:last-child {
+      border-bottom: none;
+    }
+    
+    .servings-info {
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+    
+    .servings-value {
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+    
+    .calories {
+      font-size: 1.2rem;
+      font-weight: bold;
+    }
+    
+    .calories-value {
+      font-size: 1.2rem;
+      font-weight: bold;
+      padding-left: 0.5rem;
+    }
+    
+    .fat-cal {
+      font-size: 0.9rem;
+      font-weight: 500;
+      margin-left: 1rem;
+    }
+    
+    .fat-cal-value {
+      font-size: 0.9rem;
+      font-weight: 600;
+      padding-left: 0.5rem;
+    }
+    
+    .nutritional-divider {
+      height: 2px;
+      background-color: var(--black);
+      margin: 0.5rem 0;
+    }
+    
+    .nutrient {
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+    
+    .nutrient-value {
+      font-size: 0.9rem;
+      font-weight: 600;
+      margin-right: 0.5rem;
+      padding-left: 0.5rem;
+    }
+    
+    .daily-value {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--primary-color);
+      min-width: 30px;
+      text-align: right;
+      margin-left: auto;
+    }
+    
+    .daily-value-note {
+      margin-top: 0.5rem;
+      font-size: 0.8rem;
+      color: #666;
+      text-align: center;
+    }
+    
+    .daily-value-note p {
+      margin: 0;
+    }
+    
+    /* Responsive adjustments for nutritional facts */
+    @media only screen and (max-width: 768px) {
+      .nutritional-facts {
+        max-width: 100%;
+        padding: 0.75rem;
+      }
+    
+      .item-codes {
+        flex-direction: column;
+        gap: 0.5rem;
+      }
+    
+      .item-code-row {
+        flex-direction: row;
+        justify-content: space-between;
+      }
+    
+      .nutritional-row {
+        font-size: 0.85rem;
+      }
+    
+      .calories {
+        font-size: 1.1rem;
+      }
+    
+      .calories-value {
+        font-size: 1.1rem;
+      }
+    }
+    
+    /* ------------------------------------------- */
+    .blogss {
+      padding: 5rem 0 15rem 0;
+    }
+    
+    .blogss .grid {
+      display: flex;
+      gap: 2rem;
+    }
+    
+    .blogss .grid .card {
+      width: 100%;
+      height: 300px;
+      padding-top: 2rem;
+    
+      position: relative;
+    }
+    
+    .blogss .grid .card.animate {
+      animation: card-scale 1s ease;
+    }
+    
+    .blogss .grid .card .image-wrapper {
+      overflow: hidden;
+      height: 100%;
+      width: 100%;
+      border-radius: 3px;
+    }
+    
+    .blogss .grid .card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 3px;
+      transition: 0.4s ease;
+    }
+    
+    .blogss .grid .card .content {
+      width: 90%;
+      position: absolute;
+      bottom: -7rem;
+      left: 3%;
+      background-color: #fff;
+    
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 2rem 0.5rem;
+      gap: 0.5rem;
+      border-radius: 2px;
+      transition: 0.4s ease;
+    }
+    
+    .blogss .grid .card .content h3 {
+      text-align: center;
+      font-size: 1.4rem;
+    }
+    
+    .blogss .grid .card .content p {
+      text-align: center;
+      font-size: 1.1rem;
+      padding-bottom: 0.5rem;
+      color: #333333c4;
+    }
+    
+    .blogss .grid .card .content button {
+      color: var(--white-color);
+      background-color: var(--primary-color) !important;
+      border: 1px solid var(--primary-color);
+      font-size: 1rem;
+    }
+    
+    .blogss .grid .card .content button:hover {
+      background-color: var(--white-color) !important;
+      color: var(--primary-color) !important;
+    }
+    
+    .blogss .grid .card:hover img {
+      transform: scale(1.1);
+    }
+    
+    .blogss .grid .card:hover .content {
+      bottom: -6rem;
+    }
+    
+    @media only screen and (max-width: 768px) {
+      .blogss {
+        padding: 2.5rem 0 5rem 0;
+      }
+    
+      .blogss .grid {
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+      }
+    
+      .blogss .grid .card {
+        width: 100%;
+        height: 300px;
+        padding-top: 2rem;
+    
+        position: relative;
+    
+        margin-bottom: 3.5rem;
+      }
+    
+      .blogss .grid .card .content button {
+        color: var(--primary-color);
+        font-size: 1rem !important;
+      }
+    }
+    
+</style>

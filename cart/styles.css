@@ -1,0 +1,685 @@
+@import url("https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&family=Source+Serif+4:ital,opsz,wght@0,8..60,200..900;1,8..60,200..900&display=swap");
+
+/* ---------------Cart Page---------------- */
+.cart-page {
+  padding-top: 120px;
+  padding-bottom: 4rem;
+  min-height: 100vh;
+  background-color: #ffffff;
+}
+
+.cart-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.cart-page-title {
+  font-family: "Arimo", sans-serif;
+  font-size: 1.5rem;
+  font-weight: 400;
+  color: #000000;
+  text-align: center;
+  margin: 0 0 3rem 0;
+  padding: 0;
+  letter-spacing: 0.05em;
+}
+
+.cart-content {
+  display: grid;
+  grid-template-columns: 1fr 500px;
+  gap: 4rem;
+  align-items: start;
+}
+
+/* Left Column - Cart Items */
+.cart-items-column {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  position: sticky;
+  top: 140px;
+  align-self: start;
+}
+
+/* Custom scrollbar for cart items */
+.cart-items-column::-webkit-scrollbar {
+  width: 6px;
+}
+
+.cart-items-column::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+.cart-items-column::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 3px;
+}
+
+.cart-items-column::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+.cart-item {
+  display: flex;
+  gap: 2rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.cart-item-image {
+  width: 200px;
+  height: 200px;
+  flex-shrink: 0;
+  background-color: #f8f8f8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.cart-item-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.cart-item-details {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.cart-item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 2rem;
+}
+
+.cart-item-name {
+  font-family: "Source Serif 4", serif;
+  font-size: 1.5rem;
+  font-weight: 400;
+  color: #000000;
+  margin: 0;
+  padding: 0;
+}
+
+.cart-item-price {
+  font-family: "Arimo", sans-serif;
+  font-size: 1.25rem;
+  font-weight: 400;
+  color: #000000;
+  white-space: nowrap;
+}
+
+.cart-item-description {
+  font-family: "Arimo", sans-serif;
+  font-size: 0.95rem;
+  font-weight: 400;
+  color: #666666;
+  margin: 0;
+  padding: 0;
+}
+
+.cart-item-info {
+  margin: 0.5rem 0;
+}
+
+.cart-item-material {
+  font-family: "Arimo", sans-serif;
+  font-size: 0.9rem;
+  font-weight: 400;
+  color: #333333;
+  margin: 0;
+  padding: 0;
+}
+
+.cart-item-material strong {
+  font-weight: 600;
+}
+
+.cart-item-actions-row {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.cart-item-quantity {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.cart-item-quantity label {
+  font-family: "Arimo", sans-serif;
+  font-size: 0.9rem;
+  font-weight: 400;
+  color: #000000;
+}
+
+.quantity-select {
+  font-family: "Arimo", sans-serif;
+  font-size: 0.9rem;
+  font-weight: 400;
+  color: #000000;
+  padding: 0.5rem 1rem;
+  border: 1px solid #cccccc;
+  background-color: #ffffff;
+  cursor: pointer;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23000' d='M6 9L1 4h10z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 0.75rem center;
+  padding-right: 2.5rem;
+}
+
+.cart-item-delivery {
+  font-family: "Arimo", sans-serif;
+  font-size: 0.9rem;
+  font-weight: 400;
+  color: #333333;
+  margin: 0;
+  padding: 0;
+}
+
+.cart-item-actions {
+  display: flex;
+  gap: 1.5rem;
+  margin-top: 0.5rem;
+}
+
+.cart-action-link {
+  font-family: "Arimo", sans-serif;
+  font-size: 0.875rem;
+  font-weight: 400;
+  color: #000000;
+  text-decoration: underline;
+  text-underline-offset: 0.25rem;
+  transition: opacity 0.2s ease;
+}
+
+.cart-action-link:hover {
+  opacity: 0.7;
+}
+
+/* Right Column - Order Summary */
+.cart-summary-column {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+/* Custom scrollbar for cart summary */
+.cart-summary-column::-webkit-scrollbar {
+  width: 6px;
+}
+
+.cart-summary-column::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+.cart-summary-column::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 3px;
+}
+
+.cart-summary-column::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+.order-summary {
+  background-color: #f9f9f9;
+  padding: 2rem;
+  border: 1px solid #e5e5e500;
+}
+
+.order-summary-title {
+  font-family: "Arimo", sans-serif;
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #000000;
+  margin: 0 0 1.5rem 0;
+  padding: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.order-summary-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.order-summary-row:last-of-type {
+  border-bottom: none;
+}
+
+.order-label {
+  font-family: "Arimo", sans-serif;
+  font-size: 0.9rem;
+  font-weight: 400;
+  color: #333333;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.info-icon-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  color: #666666;
+  font-size: 0.875rem;
+  transition: color 0.2s ease;
+}
+
+.info-icon-btn:hover {
+  color: #000000;
+}
+
+.order-value {
+  font-family: "Arimo", sans-serif;
+  font-size: 0.9rem;
+  font-weight: 400;
+  color: #000000;
+}
+
+.order-summary-expandable {
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.order-summary-toggle {
+  width: 100%;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: "Arimo", sans-serif;
+  font-size: 0.9rem;
+  font-weight: 400;
+  color: #333333;
+  transition: color 0.2s ease;
+}
+
+.order-summary-toggle:hover {
+  color: #000000;
+}
+
+.order-summary-toggle i {
+  font-size: 0.75rem;
+  transition: transform 0.2s ease;
+}
+
+.order-summary-toggle[aria-expanded="true"] i {
+  transform: rotate(180deg);
+}
+
+.order-summary-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 0 0.75rem 0;
+  margin-top: 1rem;
+  border-top: 2px solid #000000;
+}
+
+.order-summary-total .order-label {
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.order-summary-total .order-value {
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.order-summary-note {
+  font-family: "Arimo", sans-serif;
+  font-size: 0.875rem;
+  font-weight: 400;
+  color: #666666;
+  margin: 1rem 0 0 0;
+  padding: 0;
+  text-align: center;
+}
+
+.checkout-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.checkout-btn {
+  width: 100%;
+  padding: 1rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.paypal-btn {
+  width: 100%;
+  padding: 1rem;
+  background-color: #ffffff;
+  border: 1px solid #cccccc;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  font-family: "Arimo", sans-serif;
+  font-size: 0.875rem;
+  font-weight: 400;
+  color: #000000;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.paypal-btn:hover {
+  border-color: #999999;
+  background-color: #f8f8f8;
+}
+
+.paypal-logo {
+  height: 20px;
+  width: auto;
+}
+
+.paypal-note {
+  font-family: "Arimo", sans-serif;
+  font-size: 0.75rem;
+  font-weight: 400;
+  color: #666666;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+.paypal-link {
+  color: #006b6b;
+  text-decoration: underline;
+  text-underline-offset: 0.15rem;
+}
+
+.paypal-link:hover {
+  opacity: 0.8;
+}
+
+/* Tiffany Blue Box Section */
+.tiffany-box-section {
+  padding: 2rem;
+  background-color: #f8f8f8;
+  text-align: center;
+}
+
+.tiffany-box-image {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+.tiffany-box-title {
+  font-family: "Arimo", sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #000000;
+  margin: 0 0 0.75rem 0;
+  padding: 0;
+}
+
+.tiffany-box-description {
+  font-family: "Arimo", sans-serif;
+  font-size: 0.875rem;
+  font-weight: 400;
+  color: #333333;
+  margin: 0 0 1rem 0;
+  padding: 0;
+  line-height: 1.5;
+}
+
+.tiffany-box-link {
+  font-family: "Arimo", sans-serif;
+  font-size: 0.875rem;
+  font-weight: 400;
+  color: #006b6b;
+  text-decoration: underline;
+  text-underline-offset: 0.25rem;
+  transition: opacity 0.2s ease;
+}
+
+.tiffany-box-link:hover {
+  opacity: 0.8;
+}
+
+/* The Tiffany Experience Section */
+.tiffany-experience-section {
+  padding: 2rem;
+  background-color: #ffffff;
+  border: 1px solid #e5e5e5;
+}
+
+.tiffany-experience-title {
+  font-family: "Arimo", sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #000000;
+  margin: 0 0 1.5rem 0;
+  padding: 0;
+}
+
+/* Accordion Styles */
+.tiffany-accordion {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.accordion-item {
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.accordion-item:last-child {
+  border-bottom: none;
+}
+
+.accordion-header {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 0;
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+  font-family: "Arimo", sans-serif;
+  font-size: 0.9rem;
+  font-weight: 400;
+  color: #000000;
+  transition: opacity 0.2s ease;
+  position: relative;
+}
+
+.accordion-header:hover {
+  opacity: 0.7;
+}
+
+.accordion-header i:first-child {
+  width: 20px;
+  text-align: center;
+  color: #666666;
+  flex-shrink: 0;
+}
+
+.accordion-header span {
+  flex: 1;
+}
+
+.accordion-icon {
+  font-size: 0.75rem;
+  color: #999999;
+  transition: transform 0.3s ease;
+  flex-shrink: 0;
+}
+
+.accordion-header[aria-expanded="true"] .accordion-icon {
+  transform: rotate(180deg);
+}
+
+.accordion-content {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease, padding 0.4s ease;
+  padding: 0;
+}
+
+.accordion-content.open {
+  max-height: 10000px;
+  padding-top: 0.5rem;
+}
+
+.accordion-body {
+  padding: 0 0 1rem 2rem;
+  font-family: "Arimo", sans-serif;
+  font-size: 0.875rem;
+  font-weight: 400;
+  color: #333333;
+  line-height: 1.6;
+}
+
+.accordion-body p {
+  margin: 0 0 1rem 0;
+}
+
+.accordion-body p:last-child {
+  margin-bottom: 0;
+}
+
+.accordion-subtitle {
+  font-family: "Arimo", sans-serif;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #000000;
+  margin: 1.5rem 0 0.75rem 0;
+}
+
+.accordion-subtitle:first-child {
+  margin-top: 0;
+}
+
+.accordion-list {
+  list-style: none;
+  margin: 0 0 1rem 0;
+  padding: 0;
+}
+
+.accordion-list li {
+  margin: 0 0 0.75rem 0;
+  padding-left: 1.5rem;
+  position: relative;
+}
+
+.accordion-list li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: #666666;
+}
+
+.accordion-list li:last-child {
+  margin-bottom: 0;
+}
+
+.accordion-body a {
+  color: #006b6b;
+  text-decoration: underline;
+  text-underline-offset: 0.15rem;
+  transition: opacity 0.2s ease;
+}
+
+.accordion-body a:hover {
+  opacity: 0.8;
+}
+
+/* Responsive styles */
+@media (max-width: 1024px) {
+  .cart-content {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .cart-items-column {
+    position: static;
+    max-height: none;
+    overflow-y: visible;
+  }
+
+  .cart-item {
+    flex-direction: column;
+  }
+
+  .cart-item-image {
+    width: 100%;
+    max-width: 300px;
+    margin: 0 auto;
+  }
+
+  .cart-item-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 768px) {
+  .cart-page {
+    padding-top: 100px;
+    padding-bottom: 2rem;
+  }
+
+  .cart-container {
+    padding: 0 1rem;
+  }
+
+  .cart-page-title {
+    font-size: 1.25rem;
+    margin-bottom: 2rem;
+  }
+
+  .cart-item {
+    gap: 1.5rem;
+  }
+
+  .cart-item-image {
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+  }
+
+  .cart-item-name {
+    font-size: 1.25rem;
+  }
+
+  .order-summary,
+  .tiffany-box-section,
+  .tiffany-experience-section {
+    padding: 1.5rem;
+  }
+}

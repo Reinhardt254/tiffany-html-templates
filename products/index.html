@@ -1,0 +1,934 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="/category/styles.css" />
+    <link rel="stylesheet" href="/styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="header-top">
+        <div class="header-top-left">
+          <button
+            class="icon-button mobile-menu-toggle"
+            aria-label="Menu"
+            id="mobileMenuToggle"
+          >
+            <i class="fa fa-bars" aria-hidden="true"></i>
+          </button>
+          <button class="icon-button" aria-label="Search">
+            <i class="fa fa-search" aria-hidden="true"></i>
+          </button>
+          <button class="icon-button" aria-label="Location">
+            <i class="fa fa-map-marker-alt" aria-hidden="true"></i>
+          </button>
+        </div>
+        <div class="header-top-right">
+          <button
+            onclick="openContactPopup()"
+            class="icon-button"
+            aria-label="Notifications"
+          >
+            <i class="fa fa-bell" aria-hidden="true"></i>
+          </button>
+          <button class="icon-button" aria-label="Account">
+            <i class="fa fa-user" aria-hidden="true"></i>
+          </button>
+          <button class="icon-button" aria-label="Shopping Bag">
+            <i class="fa fa-shopping-bag" aria-hidden="true"></i>
+          </button>
+        </div>
+
+        <div class="header-main">
+          <h1 class="header-logo">TIFFANY&CO.</h1>
+          <nav class="header-nav" id="headerNav-mobile">
+            <div class="header-nav-links">
+              <button
+                class="mobile-nav-close"
+                aria-label="Close menu"
+                id="mobileNavClose"
+              >
+                <i class="fa fa-times" aria-hidden="true"></i>
+              </button>
+              <a href="#" class="nav-link">HIGH JEWELRY</a>
+              <a href="#" class="nav-link">JEWELRY</a>
+              <a href="#" class="nav-link">LOVE & ENGAGEMENT</a>
+              <a href="#" class="nav-link">WATCHES</a>
+              <a href="#" class="nav-link">HOME</a>
+              <a href="#" class="nav-link">ACCESSORIES</a>
+              <a href="#" class="nav-link">GIFTS</a>
+              <a href="#" class="nav-link">World of Tiffany</a>
+            </div>
+          </nav>
+        </div>
+      </div>
+    </header>
+    <!-- --------------------Promotional Cards Section----------------- -->
+    <h2 class="gifts-page-title mobile-title">ALL PRODUCTS</h2>
+    <span class="gifts-product-count mobile-title">271 PRODUCTS</span>
+
+    <section class="gifts-promo header-watcher">
+      <div class="gifts-promo-swiper swiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <div class="gifts-promo-card">
+              <div class="gifts-promo-image">
+                <img
+                  src="https://media.tiffany.com/is/image/tco/2025_HOLIDAY_STILL_1x1_9"
+                  alt="Gifts for Her"
+                />
+              </div>
+              <h3 class="gifts-promo-title">Bracelets</h3>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="gifts-promo-card">
+              <div class="gifts-promo-image">
+                <img
+                  src="https://media.tiffany.com/is/image/tco/2025_HOLIDAY_STILL_1x1_14-1"
+                  alt="Tiny Treasures"
+                />
+              </div>
+              <h3 class="gifts-promo-title">Tiny Treasures</h3>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="gifts-promo-card">
+              <div class="gifts-promo-image">
+                <img
+                  src="https://media.tiffany.com/is/image/tco/2025_HOLIDAY_STILL_1x1_38"
+                  alt="Gifts for Him"
+                />
+              </div>
+              <h3 class="gifts-promo-title">Earrings</h3>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="gifts-promo-card">
+              <div class="gifts-promo-image">
+                <img
+                  src="https://media.tiffany.com/is/image/tco/2025_HOLIDAY_STILL_1x1_32"
+                  alt="Gifts to Engrave"
+                />
+              </div>
+              <h3 class="gifts-promo-title">Engraved</h3>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- --------------------Control Bar Section----------------- -->
+    <section class="gifts-controls">
+      <div class="gifts-controls-container">
+        <div class="gifts-controls-left">
+          <div class="sort-dropdown">
+            <button
+              class="gifts-control-button sort-dropdown-toggle"
+              id="sortToggle"
+            >
+              SORT BY
+              <svg
+                width="12"
+                height="12"
+                viewBox="0 0 12 12"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M3 4.5L6 7.5L9 4.5"
+                  stroke="black"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </button>
+            <div class="sort-dropdown-menu" id="sortDropdown">
+              <button class="sort-option" data-sort="price-asc">
+                Price: Low to High
+              </button>
+              <button class="sort-option" data-sort="price-desc">
+                Price: High to Low
+              </button>
+              <button class="sort-option" data-sort="newest">Newest</button>
+            </div>
+          </div>
+          <span class="gifts-product-count desktop-title">271 PRODUCTS</span>
+        </div>
+        <div class="gifts-controls-center">
+          <h2 class="gifts-page-title desktop-title">ALL PRODUCTS</h2>
+        </div>
+        <div class="gifts-controls-right">
+          <!-- <label class="gifts-checkbox-label">
+            <input type="checkbox" class="gifts-checkbox" />
+            <span>PERSONALIZE</span>
+          </label> -->
+          <button class="gifts-control-button" id="filtersButton">
+            FILTERS
+            <svg
+              width="16"
+              height="16"
+              viewBox="0 0 16 16"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M2 4H14M4 8H12M6 12H10"
+                stroke="black"
+                stroke-width="1.5"
+                stroke-linecap="round"
+              />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- --------------------Product Grid Section----------------- -->
+    <section class="gifts-products">
+      <div class="gifts-products-container">
+        <div class="gifts-product-card">
+          <div class="gifts-product-image">
+            <button class="gifts-add-to-cart" aria-label="Add to cart">
+              <i class="fa fa-shopping-bag" aria-hidden="true"></i>
+            </button>
+            <img
+              src="https://media.tiffany.com/is/image/tco/60011679_PDT_MAIN1X1"
+              alt="Tiffany T Wire Ring"
+            />
+          </div>
+          <div class="gifts-product-info">
+            <h3 class="gifts-product-name">Tiffany T</h3>
+            <p class="gifts-product-description">Wire Ring in Yellow Gold</p>
+            <p class="gifts-product-price">$1,475</p>
+          </div>
+        </div>
+        <div class="gifts-product-card">
+          <div class="gifts-product-image">
+            <button class="gifts-add-to-cart" aria-label="Add to cart">
+              <i class="fa fa-shopping-bag" aria-hidden="true"></i>
+            </button>
+            <img
+              src="https://media.tiffany.com/is/image/tco/69346464_ER_MAIN1X1"
+              alt="Tiffany T Wire Bracelet"
+            />
+          </div>
+          <div class="gifts-product-info">
+            <h3 class="gifts-product-name">Tiffany T</h3>
+            <p class="gifts-product-description">
+              Wire Bracelet in Yellow Gold
+            </p>
+            <p class="gifts-product-price">$3,200</p>
+          </div>
+        </div>
+        <div class="gifts-product-card">
+          <div class="gifts-product-image">
+            <button class="gifts-add-to-cart" aria-label="Add to cart">
+              <i class="fa fa-shopping-bag" aria-hidden="true"></i>
+            </button>
+            <img
+              src="https://media.tiffany.com/is/image/tco/69526012_BLT_MAIN1X1"
+              alt="Tiffany HardWear Medium Link Earrings"
+            />
+          </div>
+          <div class="gifts-product-info">
+            <h3 class="gifts-product-name">Tiffany HardWear</h3>
+            <p class="gifts-product-description">
+              Medium Link Earrings in Yellow Gold
+            </p>
+            <p class="gifts-product-price">$3,500</p>
+          </div>
+        </div>
+
+        <div class="gifts-product-card">
+          <div class="gifts-product-image">
+            <button class="gifts-add-to-cart" aria-label="Add to cart">
+              <i class="fa fa-shopping-bag" aria-hidden="true"></i>
+            </button>
+            <img
+              src="https://media.tiffany.com/is/image/tco/60011679_PDT_MAIN1X1"
+              alt="Tiffany T Wire Ring"
+            />
+          </div>
+          <div class="gifts-product-info">
+            <h3 class="gifts-product-name">Tiffany T</h3>
+            <p class="gifts-product-description">Wire Ring in Yellow Gold</p>
+            <p class="gifts-product-price">$1,475</p>
+          </div>
+        </div>
+        <div class="gifts-product-card">
+          <div class="gifts-product-image">
+            <button class="gifts-add-to-cart" aria-label="Add to cart">
+              <i class="fa fa-shopping-bag" aria-hidden="true"></i>
+            </button>
+            <img
+              src="https://media.tiffany.com/is/image/tco/69346464_ER_MAIN1X1"
+              alt="Tiffany T Wire Bracelet"
+            />
+          </div>
+          <div class="gifts-product-info">
+            <h3 class="gifts-product-name">Tiffany T</h3>
+            <p class="gifts-product-description">
+              Wire Bracelet in Yellow Gold
+            </p>
+            <p class="gifts-product-price">$3,200</p>
+          </div>
+        </div>
+        <div class="gifts-product-card">
+          <div class="gifts-product-image">
+            <button class="gifts-add-to-cart" aria-label="Add to cart">
+              <i class="fa fa-shopping-bag" aria-hidden="true"></i>
+            </button>
+            <img
+              src="https://media.tiffany.com/is/image/tco/69526012_BLT_MAIN1X1"
+              alt="Tiffany HardWear Medium Link Earrings"
+            />
+          </div>
+          <div class="gifts-product-info">
+            <h3 class="gifts-product-name">Tiffany HardWear</h3>
+            <p class="gifts-product-description">
+              Medium Link Earrings in Yellow Gold
+            </p>
+            <p class="gifts-product-price">$3,500</p>
+          </div>
+        </div>
+
+        <div class="gifts-product-card">
+          <div class="gifts-product-image">
+            <button class="gifts-add-to-cart" aria-label="Add to cart">
+              <i class="fa fa-shopping-bag" aria-hidden="true"></i>
+            </button>
+            <img
+              src="https://media.tiffany.com/is/image/tco/60011679_PDT_MAIN1X1"
+              alt="Tiffany T Wire Ring"
+            />
+          </div>
+          <div class="gifts-product-info">
+            <h3 class="gifts-product-name">Tiffany T</h3>
+            <p class="gifts-product-description">Wire Ring in Yellow Gold</p>
+            <p class="gifts-product-price">$1,475</p>
+          </div>
+        </div>
+        <div class="gifts-product-card">
+          <div class="gifts-product-image">
+            <button class="gifts-add-to-cart" aria-label="Add to cart">
+              <i class="fa fa-shopping-bag" aria-hidden="true"></i>
+            </button>
+            <img
+              src="https://media.tiffany.com/is/image/tco/69346464_ER_MAIN1X1"
+              alt="Tiffany T Wire Bracelet"
+            />
+          </div>
+          <div class="gifts-product-info">
+            <h3 class="gifts-product-name">Tiffany T</h3>
+            <p class="gifts-product-description">
+              Wire Bracelet in Yellow Gold
+            </p>
+            <p class="gifts-product-price">$3,200</p>
+          </div>
+        </div>
+        <div class="gifts-product-card">
+          <div class="gifts-product-image">
+            <button class="gifts-add-to-cart" aria-label="Add to cart">
+              <i class="fa fa-shopping-bag" aria-hidden="true"></i>
+            </button>
+            <img
+              src="https://media.tiffany.com/is/image/tco/69526012_BLT_MAIN1X1"
+              alt="Tiffany HardWear Medium Link Earrings"
+            />
+          </div>
+          <div class="gifts-product-info">
+            <h3 class="gifts-product-name">Tiffany HardWear</h3>
+            <p class="gifts-product-description">
+              Medium Link Earrings in Yellow Gold
+            </p>
+            <p class="gifts-product-price">$3,500</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="footer-breadcrumbs">
+        <a href="#">Home</a>
+        <span>/</span>
+        <a href="#">HOMEPAGE</a>
+      </div>
+
+      <div class="footer-newsletter-section">
+        <h2 class="newsletter-heading">Latest from Tiffany</h2>
+        <form class="newsletter-form">
+          <div class="newsletter-input-wrapper">
+            <input
+              type="email"
+              id="newsletter-email"
+              class="newsletter-input"
+              placeholder="EMAIL"
+              required
+            />
+          </div>
+          <button type="submit" class="newsletter-button">SIGN UP</button>
+        </form>
+      </div>
+      <div class="footer-upper">
+        <div class="footer-container">
+          <div class="footer-column">
+            <h4 class="footer-heading">SUPPORT</h4>
+            <ul class="footer-links">
+              <li><a href="#">Track Your Order</a></li>
+              <li><a href="#">Contact Us</a></li>
+              <li><a href="#">Book an Appointment</a></li>
+              <li><a href="#">Frequently Asked Questions</a></li>
+              <li><a href="#">Shipping & Return Policy</a></li>
+              <li><a href="#">Store Information | Store List</a></li>
+              <li><a href="#">Site Index</a></li>
+              <li><a href="#">Gift Card</a></li>
+              <li><a href="#">Jewelry Gift Guide</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h4 class="footer-heading">SERVICES</h4>
+            <ul class="footer-links">
+              <li><a href="#">Holiday Services</a></li>
+              <li><a href="#">Contact a Tiffany Diamond Expert</a></li>
+              <li><a href="#">Request Repair</a></li>
+              <li><a href="#">Personalization</a></li>
+              <li><a href="#">Business Accounts</a></li>
+              <li><a href="#">Tiffany Select Financing</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h4 class="footer-heading">ABOUT</h4>
+            <ul class="footer-links">
+              <li><a href="#">Sustainability</a></li>
+              <li><a href="#">Tiffany & Co Foundation</a></li>
+              <li><a href="#">Tiffany Careers</a></li>
+              <li><a href="#">Tiffany for the Press</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h4 class="footer-heading">LEGAL</h4>
+            <ul class="footer-links">
+              <li><a href="#">Privacy Policy</a></li>
+              <li><a href="#">Terms & Conditions</a></li>
+              <li><a href="#">Accessibility Statement</a></li>
+              <li><a href="#">Transparency in Coverage</a></li>
+              <li><a href="#">California Privacy</a></li>
+              <li>
+                <a href="#">Human Rights and Supply Chain Transparency</a>
+              </li>
+              <li>
+                <a href="#">Do Not Sell or Share My Personal Information</a>
+              </li>
+              <li><a href="#">Opt-out of Targeted Advertising</a></li>
+              <li><a href="#">Product Safety</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-separator"></div>
+      <div class="footer-bottom">
+        <div class="footer-container">
+          <div class="footer-bottom-left">
+            <p class="footer-copyright">T&Co. 2026</p>
+            <p class="footer-location">
+              Change Location:
+              <a href="#" class="location-link">United States</a>
+            </p>
+          </div>
+          <div class="footer-bottom-center">
+            <div class="footer-logo">
+              <svg
+                width="32"
+                height="32"
+                viewBox="0 0 32 32"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <!-- T letter -->
+                <path
+                  d="M12 8V20M8 12H16"
+                  stroke="black"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                />
+                <!-- C letter (intertwined) -->
+                <path
+                  d="M20 10C20 14.4183 23.5817 18 28 18"
+                  stroke="black"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  fill="none"
+                />
+                <path
+                  d="M28 10C28 5.58172 24.4183 2 20 2"
+                  stroke="black"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  fill="none"
+                />
+                <path
+                  d="M20 2V10"
+                  stroke="black"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </div>
+          </div>
+          <div class="footer-bottom-right">
+            <a href="#" class="footer-social-link">Instagram</a>
+            <a href="#" class="footer-social-link">Twitter</a>
+            <a href="#" class="footer-social-link">Facebook</a>
+            <a href="#" class="footer-social-link">YouTube</a>
+            <a href="#" class="footer-social-link">Pinterest</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Filters Popup -->
+    <div class="filters-overlay" id="filtersOverlay">
+      <div class="filters-sidebar">
+        <button
+          class="filters-close"
+          id="filtersClose"
+          aria-label="Close filters"
+        >
+          <svg
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M18 6L6 18M6 6L18 18"
+              stroke="black"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+        </button>
+
+        <h2 class="filters-heading">Filters</h2>
+
+        <div class="filters-content">
+          <div class="filter-group">
+            <button class="filter-toggle">
+              <span>Category</span>
+              <svg
+                width="12"
+                height="12"
+                viewBox="0 0 12 12"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M3 4.5L6 7.5L9 4.5"
+                  stroke="black"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </button>
+            <div class="filter-content">
+              <div class="filter-options">
+                <button class="filter-option">Rings</button>
+                <button class="filter-option">Necklaces</button>
+                <button class="filter-option">Earrings</button>
+                <button class="filter-option">Bracelets</button>
+                <button class="filter-option">Pendants</button>
+                <button class="filter-option">Charms</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <button class="filter-toggle">
+              <span>Material</span>
+              <svg
+                width="12"
+                height="12"
+                viewBox="0 0 12 12"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M3 4.5L6 7.5L9 4.5"
+                  stroke="black"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </button>
+            <div class="filter-content">
+              <div class="filter-options">
+                <button class="filter-option">Yellow Gold</button>
+                <button class="filter-option">White Gold</button>
+                <button class="filter-option">Rose Gold</button>
+                <button class="filter-option">Platinum</button>
+                <button class="filter-option">Sterling Silver</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <button class="filter-toggle">
+              <span>Gemstones</span>
+              <svg
+                width="12"
+                height="12"
+                viewBox="0 0 12 12"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M3 4.5L6 7.5L9 4.5"
+                  stroke="black"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </button>
+            <div class="filter-content">
+              <div class="filter-options">
+                <button class="filter-option">Diamond</button>
+                <button class="filter-option">Ruby</button>
+                <button class="filter-option">Sapphire</button>
+                <button class="filter-option">Emerald</button>
+                <button class="filter-option">Pearl</button>
+                <button class="filter-option">Tanzanite</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <button class="filter-toggle">
+              <span>Designer & Collection</span>
+              <svg
+                width="12"
+                height="12"
+                viewBox="0 0 12 12"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M3 4.5L6 7.5L9 4.5"
+                  stroke="black"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </button>
+            <div class="filter-content">
+              <div class="filter-options">
+                <button class="filter-option">Tiffany Lock</button>
+                <button class="filter-option">Tiffany T</button>
+                <button class="filter-option">Tiffany Hardwear</button>
+                <button class="filter-option">Bird on a Rock</button>
+                <button class="filter-option">Sixteen Stone by Tiffany</button>
+                <button class="filter-option">Elsa Peretti®</button>
+                <button class="filter-option">Tiffany Victoria®</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="filter-group filter-group-expanded">
+            <button class="filter-toggle">
+              <span>Price</span>
+              <svg
+                width="12"
+                height="12"
+                viewBox="0 0 12 12"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M3 4.5L6 7.5L9 4.5"
+                  stroke="black"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </button>
+            <div class="filter-content">
+              <div class="price-slider-container">
+                <input
+                  type="range"
+                  min="120"
+                  max="500000"
+                  value="120"
+                  class="price-slider price-slider-min"
+                  id="priceMin"
+                />
+                <input
+                  type="range"
+                  min="120"
+                  max="500000"
+                  value="500000"
+                  class="price-slider price-slider-max"
+                  id="priceMax"
+                />
+              </div>
+              <div class="price-inputs">
+                <input
+                  type="text"
+                  class="price-input"
+                  value="$120"
+                  id="priceMinInput"
+                />
+                <input
+                  type="text"
+                  class="price-input"
+                  value="$500,000"
+                  id="priceMaxInput"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="filters-actions">
+          <button class="filters-clear-btn">CLEAR ALL</button>
+          <button class="filters-view-btn">VIEW 1,789 ITEMS</button>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      // Header scroll behavior (pattern from example.html)
+      (function () {
+        const header = document.querySelector("header");
+        const heroSection = document.querySelector(".header-watcher");
+
+        if (!header || !heroSection) return;
+
+        let lastScroll = 0;
+        const NAV_HEIGHT = heroSection.offsetHeight;
+
+        window.addEventListener("scroll", () => {
+          const currentScroll = window.pageYOffset;
+
+          if (currentScroll > NAV_HEIGHT) {
+            header.classList.add("scrolled");
+
+            // Show header only when scrolling up
+            if (currentScroll < lastScroll) {
+              header.classList.add("show");
+            } else {
+              header.classList.remove("show");
+            }
+          } else {
+            header.classList.remove("scrolled");
+            header.classList.remove("show");
+          }
+
+          lastScroll = currentScroll;
+        });
+      })();
+
+      // Sort dropdown functionality
+      const sortToggle = document.getElementById("sortToggle");
+      const sortDropdown = document.querySelector(".sort-dropdown");
+      const sortOptions = document.querySelectorAll(".sort-option");
+
+      if (sortToggle && sortDropdown) {
+        sortToggle.addEventListener("click", (e) => {
+          e.stopPropagation();
+          sortDropdown.classList.toggle("active");
+        });
+
+        // Close dropdown when clicking outside
+        document.addEventListener("click", (e) => {
+          if (!sortDropdown.contains(e.target)) {
+            sortDropdown.classList.remove("active");
+          }
+        });
+
+        // Handle sort option selection
+        sortOptions.forEach((option) => {
+          option.addEventListener("click", (e) => {
+            e.stopPropagation();
+
+            // Remove active class from all options
+            sortOptions.forEach((opt) => opt.classList.remove("active"));
+
+            // Add active class to selected option
+            option.classList.add("active");
+
+            // Get sort type
+            const sortType = option.getAttribute("data-sort");
+
+            // Update button text
+            const optionText = option.textContent;
+            sortToggle.innerHTML = `
+              ${optionText}
+              <svg
+                width="12"
+                height="12"
+                viewBox="0 0 12 12"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M3 4.5L6 7.5L9 4.5"
+                  stroke="black"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            `;
+
+            // Close dropdown
+            sortDropdown.classList.remove("active");
+
+            // Here you would implement the actual sorting logic
+            console.log("Sort by:", sortType);
+          });
+        });
+      }
+
+      // Mobile menu functionality
+      const headerNavMobile = document.getElementById("headerNav-mobile");
+      const mobileMenuToggle = document.getElementById("mobileMenuToggle");
+      const mobileNavClose = document.getElementById("mobileNavClose");
+
+      mobileMenuToggle.addEventListener("click", () => {
+        headerNavMobile.classList.toggle("active");
+      });
+
+      mobileNavClose.addEventListener("click", () => {
+        headerNavMobile.classList.remove("active");
+      });
+
+      // Filters popup functionality
+      const filtersButton = document.getElementById("filtersButton");
+      const filtersOverlay = document.getElementById("filtersOverlay");
+      const filtersClose = document.getElementById("filtersClose");
+
+      if (filtersButton && filtersOverlay) {
+        filtersButton.addEventListener("click", () => {
+          filtersOverlay.classList.add("active");
+          document.body.style.overflow = "hidden";
+        });
+      }
+
+      if (filtersClose) {
+        filtersClose.addEventListener("click", () => {
+          filtersOverlay.classList.remove("active");
+          document.body.style.overflow = "";
+        });
+      }
+
+      if (filtersOverlay) {
+        filtersOverlay.addEventListener("click", (e) => {
+          if (e.target === filtersOverlay) {
+            filtersOverlay.classList.remove("active");
+            document.body.style.overflow = "";
+          }
+        });
+      }
+
+      // Filter toggle functionality
+      const filterToggles = document.querySelectorAll(".filter-toggle");
+      filterToggles.forEach((toggle) => {
+        toggle.addEventListener("click", () => {
+          const filterGroup = toggle.closest(".filter-group");
+          filterGroup.classList.toggle("filter-group-expanded");
+        });
+      });
+
+      // Filter option selection
+      const filterOptions = document.querySelectorAll(".filter-option");
+      filterOptions.forEach((option) => {
+        option.addEventListener("click", () => {
+          option.classList.toggle("active");
+        });
+      });
+
+      // Price slider functionality
+      const priceMin = document.getElementById("priceMin");
+      const priceMax = document.getElementById("priceMax");
+      const priceMinInput = document.getElementById("priceMinInput");
+      const priceMaxInput = document.getElementById("priceMaxInput");
+
+      function formatPrice(value) {
+        if (value >= 1000) {
+          return "$" + value.toLocaleString();
+        }
+        return "$" + value;
+      }
+
+      function updatePriceInputs() {
+        if (priceMin && priceMinInput) {
+          priceMinInput.value = formatPrice(parseInt(priceMin.value));
+        }
+        if (priceMax && priceMaxInput) {
+          priceMaxInput.value = formatPrice(parseInt(priceMax.value));
+        }
+      }
+
+      if (priceMin) {
+        priceMin.addEventListener("input", () => {
+          if (parseInt(priceMin.value) > parseInt(priceMax.value)) {
+            priceMin.value = priceMax.value;
+          }
+          updatePriceInputs();
+        });
+      }
+
+      if (priceMax) {
+        priceMax.addEventListener("input", () => {
+          if (parseInt(priceMax.value) < parseInt(priceMin.value)) {
+            priceMax.value = priceMin.value;
+          }
+          updatePriceInputs();
+        });
+      }
+
+      // Initialize price display
+      updatePriceInputs();
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script>
+      // Initialize Swiper for Promotional Cards section
+      const promoSwiper = new Swiper(".gifts-promo-swiper", {
+        slidesPerView: 2,
+        spaceBetween: 16,
+        breakpoints: {
+          768: {
+            slidesPerView: 2,
+            spaceBetween: 0.5,
+          },
+          1024: {
+            slidesPerView: 4,
+            spaceBetween: 16,
+          },
+        },
+      });
+    </script>
+  </body>
+</html>

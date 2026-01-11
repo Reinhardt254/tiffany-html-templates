@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="/product-details/styles.css" />
+    <link rel="stylesheet" href="/styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="header-top">
+        <div class="header-top-left">
+          <button
+            class="icon-button mobile-menu-toggle"
+            aria-label="Menu"
+            id="mobileMenuToggle"
+          >
+            <i class="fa fa-bars" aria-hidden="true"></i>
+          </button>
+          <button class="icon-button" aria-label="Search">
+            <i class="fa fa-search" aria-hidden="true"></i>
+          </button>
+          <button class="icon-button" aria-label="Location">
+            <i class="fa fa-map-marker-alt" aria-hidden="true"></i>
+          </button>
+        </div>
+        <div class="header-top-right">
+          <button
+            onclick="openContactPopup()"
+            class="icon-button"
+            aria-label="Notifications"
+          >
+            <i class="fa fa-bell" aria-hidden="true"></i>
+          </button>
+          <button class="icon-button" aria-label="Account">
+            <i class="fa fa-user" aria-hidden="true"></i>
+          </button>
+          <button class="icon-button" aria-label="Shopping Bag">
+            <i class="fa fa-shopping-bag" aria-hidden="true"></i>
+          </button>
+        </div>
+
+        <div class="header-main">
+          <h1 class="header-logo">TIFFANY&CO.</h1>
+          <nav class="header-nav" id="headerNav-mobile">
+            <div class="header-nav-links">
+              <button
+                class="mobile-nav-close"
+                aria-label="Close menu"
+                id="mobileNavClose"
+              >
+                <i class="fa fa-times" aria-hidden="true"></i>
+              </button>
+              <a href="#" class="nav-link">HIGH JEWELRY</a>
+              <a href="#" class="nav-link">JEWELRY</a>
+              <a href="#" class="nav-link">LOVE & ENGAGEMENT</a>
+              <a href="#" class="nav-link">WATCHES</a>
+              <a href="#" class="nav-link">HOME</a>
+              <a href="#" class="nav-link">ACCESSORIES</a>
+              <a href="#" class="nav-link">GIFTS</a>
+              <a href="#" class="nav-link">World of Tiffany</a>
+            </div>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <main class="product-details">
+      <div class="product-container">
+        <!-- Left Section - Product Info (Sticky) -->
+        <div class="product-info">
+          <button class="back-button" aria-label="Go back">
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M15 18L9 12L15 6"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </button>
+
+          <h1 class="product-name">Tiffany Knot</h1>
+          <p class="product-description">
+            Pendant in Yellow Gold with Diamonds
+          </p>
+          <p class="product-price">$5,800</p>
+
+          <div class="product-variations">
+            <div class="variation-item">
+              <img
+                src="https://media.tiffany.com/is/image/tco/68887216_PDT_ALT3X3?hei=1300&wid=1300&fmt=webp"
+                alt="18k Rose Gold"
+                class="variation-thumbnail"
+              />
+              <span class="variation-label">18k Rose Gold</span>
+            </div>
+            <div class="variation-item">
+              <img
+                src="https://media.tiffany.com/is/image/tco/68887194_PDT_MAIN1X1?defaultImage=NoImageAvailableInternal"
+                alt="18k White Gold"
+                class="variation-thumbnail"
+              />
+              <span class="variation-label">18k White Gold</span>
+            </div>
+            <div class="variation-item active">
+              <img
+                src="https://media.tiffany.com/is/image/tco/70300346_PDT_SIO2X1?hei=1300&wid=1300&fmt=webp"
+                alt="18k Yellow Gold"
+                class="variation-thumbnail"
+              />
+              <span class="variation-label">18k Yellow Gold</span>
+            </div>
+          </div>
+
+          <div class="product-actions">
+            <button class="add-to-cart-btn">ADD TO CART</button>
+            <button class="contact-advisor-btn">CONTACT YOUR ADVISOR</button>
+          </div>
+
+          <div class="product-links">
+            <a href="#" class="product-link">
+              <i class="fa fa-map-marker-alt" aria-hidden="true"></i>
+              <span>FIND IN STORE</span>
+            </a>
+            <a href="#" class="product-link">
+              <i class="fa fa-heart" aria-hidden="true"></i>
+              <span>SAVE</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Section - Product Images and Details -->
+        <div class="product-gallery">
+          <div class="main-image-container">
+            <img
+              src="https://media.tiffany.com/is/image/tco/70300346_PDT_SIO2X1?hei=1300&wid=1300&fmt=webp"
+              alt="Tiffany Knot Pendant"
+              class="main-product-image"
+              id="mainProductImage"
+            />
+          </div>
+
+          <div class="product-variations-gallery">
+            <div class="variation-item-gallery">
+              <img
+                src="https://media.tiffany.com/is/image/tco/68887216_PDT_ALT3X3?hei=1300&wid=1300&fmt=webp"
+                alt="18k Rose Gold"
+                class="variation-thumbnail-gallery"
+                data-main-image="https://media.tiffany.com/is/image/tco/68887216_PDT_ALT3X3?hei=1300&wid=1300&fmt=webp"
+              />
+              <span class="variation-label-gallery">18k Rose Gold</span>
+            </div>
+            <div class="variation-item-gallery">
+              <img
+                src="https://media.tiffany.com/is/image/tco/68887194_PDT_MAIN1X1?defaultImage=NoImageAvailableInternal"
+                alt="18k White Gold"
+                class="variation-thumbnail-gallery"
+                data-main-image="https://media.tiffany.com/is/image/tco/68887194_PDT_MAIN1X1?defaultImage=NoImageAvailableInternal"
+              />
+              <span class="variation-label-gallery">18k White Gold</span>
+            </div>
+            <div class="variation-item-gallery active">
+              <img
+                src="https://media.tiffany.com/is/image/tco/70300346_PDT_SIO2X1?hei=1300&wid=1300&fmt=webp"
+                alt="18k Yellow Gold"
+                class="variation-thumbnail-gallery"
+                data-main-image="https://media.tiffany.com/is/image/tco/70300346_PDT_SIO2X1?hei=1300&wid=1300&fmt=webp"
+              />
+              <span class="variation-label-gallery">18k Yellow Gold</span>
+            </div>
+          </div>
+
+          <div class="product-details-content">
+            <div class="paypal-info">
+              <p>
+                Buy now and pay later with
+                <a href="#" class="paypal-link">PayPal</a>. Learn more
+              </p>
+            </div>
+
+            <div class="product-description-text">
+              <p>
+                Tiffany Knot is an expression of love's unwavering bonds.
+                Inspired by an archival bow crafted in 1889, Knot is a symbol of
+                life's most enduring ties and meaningful connections. This
+                necklace is crafted with yellow gold and pavé diamonds, then
+                polished by hand for high shine. Each round brilliant
+                diamond—specifically chosen to meet Tiffany's high standards—is
+                hand set at precise angles to maximize brilliance. Wear on its
+                own or layered with other chains for an unexpected pairing.
+              </p>
+            </div>
+
+            <div class="product-specifications">
+              <ul class="spec-list">
+                <li>18k yellow gold with round brilliant diamonds</li>
+                <li>Carat total weight .25</li>
+                <li>On an adjustable 15-17" chain</li>
+              </ul>
+              <a href="#" class="more-details-link">More details ></a>
+            </div>
+          </div>
+
+          <div class="product-additional-images">
+            <img
+              src="https://media.tiffany.com/is/image/tco/68887216_PDT_ALT3X3?hei=1300&wid=1300&fmt=webp"
+              alt="Tiffany Knot Detail"
+              class="additional-image"
+            />
+            <img
+              src="https://media.tiffany.com/is/image/tco/68887194_PDT_MAIN1X1?defaultImage=NoImageAvailableInternal"
+              alt="Tiffany Knot Detail"
+              class="additional-image"
+            />
+            <img
+              src="https://media.tiffany.com/is/image/tco/70300346_PDT_SIO2X1?hei=1300&wid=1300&fmt=webp"
+              alt="Tiffany Knot Detail"
+              class="additional-image"
+            />
+          </div>
+        </div>
+      </div>
+
+      <!-- --------------------Most Popular Jewellwry----------------- -->
+      <section class="popular">
+        <h2 class="sub-heading">Recommended for You</h2>
+        <div class="swiper-nav-wrapper">
+          <div class="swiper popular-swiper">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <div class="card">
+                  <div class="card-image">
+                    <img
+                      src="https://media.tiffany.com/is/image/tco/60011679_PDT_MAIN1X1"
+                      alt=""
+                    />
+                  </div>
+                  <div class="text">
+                    <h3>Tiffany Lock</h3>
+                    <p>Small Earrings in Yello Gold with Diamonds</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="swiper-slide">
+                <div class="card">
+                  <div class="card-image">
+                    <img
+                      src="https://media.tiffany.com/is/image/tco/69346464_ER_MAIN1X1"
+                      alt=""
+                    />
+                  </div>
+                  <div class="text">
+                    <h3>Pave</h3>
+                    <p>Small Earrings in Yello Gold with Diamonds</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="swiper-slide">
+                <div class="card">
+                  <div class="card-image">
+                    <img
+                      src="https://media.tiffany.com/is/image/tco/69526012_BLT_MAIN1X1"
+                      alt=""
+                    />
+                  </div>
+                  <div class="text">
+                    <h3>Tiffany Lock</h3>
+                    <p>Small Earrings in Yello Gold with Diamonds</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="swiper-slide">
+                <div class="card">
+                  <div class="card-image">
+                    <img
+                      src="https://media.tiffany.com/is/image/tco/75766300_PDT_MAIN1X1"
+                      alt=""
+                    />
+                  </div>
+                  <div class="text">
+                    <h3>Tiffany Lock</h3>
+                    <p>Small Earrings in Yello Gold with Diamonds</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="swiper-slide">
+                <div class="card">
+                  <div class="card-image">
+                    <img
+                      src="https://media.tiffany.com/is/image/tco/60011679_PDT_MAIN1X1"
+                      alt=""
+                    />
+                  </div>
+                  <div class="text">
+                    <h3>Tiffany Lock</h3>
+                    <p>Small Earrings in Yello Gold with Diamonds</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="swiper-slide">
+                <div class="card">
+                  <div class="card-image">
+                    <img
+                      src="https://media.tiffany.com/is/image/tco/69346464_ER_MAIN1X1"
+                      alt=""
+                    />
+                  </div>
+                  <div class="text">
+                    <h3>Pave</h3>
+                    <p>Small Earrings in Yello Gold with Diamonds</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="swiper-slide">
+                <div class="card">
+                  <div class="card-image">
+                    <img
+                      src="https://media.tiffany.com/is/image/tco/69526012_BLT_MAIN1X1"
+                      alt=""
+                    />
+                  </div>
+                  <div class="text">
+                    <h3>Tiffany Lock</h3>
+                    <p>Small Earrings in Yello Gold with Diamonds</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-nav-buttons">
+          <button class="swiper-button-prev-custom" aria-label="Previous">
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M15 18L9 12L15 6"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </button>
+          <div class="swiper-progress-container">
+            <div class="swiper-progress-bar">
+              <div class="swiper-progress-fill"></div>
+            </div>
+          </div>
+          <button class="swiper-button-next-custom" aria-label="Next">
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M9 18L15 12L9 6"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </button>
+        </div>
+      </section>
+          <!-- --------------------Swiper for Recommended for You----------------- -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script>
+      // Initialize Swiper for Most Popular Jewelry section
+      const popularSwiper = new Swiper(".popular-swiper", {
+        slidesPerView: "auto",
+        spaceBetween: 64,
+        navigation: {
+          nextEl: ".swiper-button-next-custom",
+          prevEl: ".swiper-button-prev-custom",
+        },
+        on: {
+          progress: function (swiper, progress) {
+            updateProgressBar(progress);
+          },
+          slideChange: function (swiper) {
+            updateProgressBar(swiper.progress);
+          },
+          init: function (swiper) {
+            updateProgressBar(swiper.progress);
+          },
+        },
+      });
+
+      function updateProgressBar(progress) {
+        const progressFill = document.querySelector(".swiper-progress-fill");
+        if (progressFill) {
+          progressFill.style.width = progress * 100 + "%";
+        }
+      }
+    </script>
+    </main>
+
+    <footer>
+      <div class="footer-breadcrumbs">
+        <a href="#">Home</a>
+        <span>/</span>
+        <a href="#">HOMEPAGE</a>
+      </div>
+
+      <div class="footer-newsletter-section">
+        <h2 class="newsletter-heading">Latest from Tiffany</h2>
+        <form class="newsletter-form">
+          <div class="newsletter-input-wrapper">
+            <input
+              type="email"
+              id="newsletter-email"
+              class="newsletter-input"
+              placeholder="EMAIL"
+              required
+            />
+          </div>
+          <button type="submit" class="newsletter-button">SIGN UP</button>
+        </form>
+      </div>
+      <div class="footer-upper">
+        <div class="footer-container">
+          <div class="footer-column">
+            <h4 class="footer-heading">SUPPORT</h4>
+            <ul class="footer-links">
+              <li><a href="#">Track Your Order</a></li>
+              <li><a href="#">Contact Us</a></li>
+              <li><a href="#">Book an Appointment</a></li>
+              <li><a href="#">Frequently Asked Questions</a></li>
+              <li><a href="#">Shipping & Return Policy</a></li>
+              <li><a href="#">Store Information | Store List</a></li>
+              <li><a href="#">Site Index</a></li>
+              <li><a href="#">Gift Card</a></li>
+              <li><a href="#">Jewelry Gift Guide</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h4 class="footer-heading">SERVICES</h4>
+            <ul class="footer-links">
+              <li><a href="#">Holiday Services</a></li>
+              <li><a href="#">Contact a Tiffany Diamond Expert</a></li>
+              <li><a href="#">Request Repair</a></li>
+              <li><a href="#">Personalization</a></li>
+              <li><a href="#">Business Accounts</a></li>
+              <li><a href="#">Tiffany Select Financing</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h4 class="footer-heading">ABOUT</h4>
+            <ul class="footer-links">
+              <li><a href="#">Sustainability</a></li>
+              <li><a href="#">Tiffany & Co Foundation</a></li>
+              <li><a href="#">Tiffany Careers</a></li>
+              <li><a href="#">Tiffany for the Press</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h4 class="footer-heading">LEGAL</h4>
+            <ul class="footer-links">
+              <li><a href="#">Privacy Policy</a></li>
+              <li><a href="#">Terms & Conditions</a></li>
+              <li><a href="#">Accessibility Statement</a></li>
+              <li><a href="#">Transparency in Coverage</a></li>
+              <li><a href="#">California Privacy</a></li>
+              <li>
+                <a href="#">Human Rights and Supply Chain Transparency</a>
+              </li>
+              <li>
+                <a href="#">Do Not Sell or Share My Personal Information</a>
+              </li>
+              <li><a href="#">Opt-out of Targeted Advertising</a></li>
+              <li><a href="#">Product Safety</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-separator"></div>
+      <div class="footer-bottom">
+        <div class="footer-container">
+          <div class="footer-bottom-left">
+            <p class="footer-copyright">T&Co. 2026</p>
+            <p class="footer-location">
+              Change Location:
+              <a href="#" class="location-link">United States</a>
+            </p>
+          </div>
+          <div class="footer-bottom-center">
+            <div class="footer-logo">
+              <svg
+                width="32"
+                height="32"
+                viewBox="0 0 32 32"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <!-- T letter -->
+                <path
+                  d="M12 8V20M8 12H16"
+                  stroke="black"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                />
+                <!-- C letter (intertwined) -->
+                <path
+                  d="M20 10C20 14.4183 23.5817 18 28 18"
+                  stroke="black"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  fill="none"
+                />
+                <path
+                  d="M28 10C28 5.58172 24.4183 2 20 2"
+                  stroke="black"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  fill="none"
+                />
+                <path
+                  d="M20 2V10"
+                  stroke="black"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </div>
+          </div>
+          <div class="footer-bottom-right">
+            <a href="#" class="footer-social-link">Instagram</a>
+            <a href="#" class="footer-social-link">Twitter</a>
+            <a href="#" class="footer-social-link">Facebook</a>
+            <a href="#" class="footer-social-link">YouTube</a>
+            <a href="#" class="footer-social-link">Pinterest</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script>
+      // Header scroll behavior (pattern from example.html)
+      (function () {
+        const header = document.querySelector("header");
+        const heroSection = document.querySelector(".header-watcher");
+
+        if (!header || !heroSection) return;
+
+        let lastScroll = 0;
+        const NAV_HEIGHT = heroSection.offsetHeight;
+
+        window.addEventListener("scroll", () => {
+          const currentScroll = window.pageYOffset;
+
+          if (currentScroll > NAV_HEIGHT) {
+            header.classList.add("scrolled");
+
+            // Show header only when scrolling up
+            if (currentScroll < lastScroll) {
+              header.classList.add("show");
+            } else {
+              header.classList.remove("show");
+            }
+          } else {
+            header.classList.remove("scrolled");
+            header.classList.remove("show");
+          }
+
+          lastScroll = currentScroll;
+        });
+      })();
+
+      // Mobile menu functionality
+      const headerNavMobile = document.getElementById("headerNav-mobile");
+      const mobileMenuToggle = document.getElementById("mobileMenuToggle");
+      const mobileNavClose = document.getElementById("mobileNavClose");
+
+      mobileMenuToggle.addEventListener("click", () => {
+        headerNavMobile.classList.toggle("active");
+      });
+
+      mobileNavClose.addEventListener("click", () => {
+        headerNavMobile.classList.remove("active");
+      });
+
+      // Back button functionality
+      const backButton = document.querySelector(".back-button");
+      if (backButton) {
+        backButton.addEventListener("click", () => {
+          window.history.back();
+        });
+      }
+
+      // Product variation selection
+      const variationItems = document.querySelectorAll(
+        ".variation-item, .variation-item-gallery"
+      );
+      const mainProductImage = document.getElementById("mainProductImage");
+
+      variationItems.forEach((item) => {
+        item.addEventListener("click", () => {
+          // Remove active class from all variations
+          variationItems.forEach((v) => v.classList.remove("active"));
+
+          // Add active class to clicked variation
+          item.classList.add("active");
+
+          // Update main image if it's a gallery variation
+          const thumbnail = item.querySelector(".variation-thumbnail-gallery");
+          if (thumbnail && mainProductImage) {
+            const newImageSrc = thumbnail.getAttribute("data-main-image");
+            if (newImageSrc) {
+              mainProductImage.src = newImageSrc;
+            }
+          }
+
+          // Sync both variation sections
+          const label = item.querySelector(
+            ".variation-label, .variation-label-gallery"
+          )?.textContent;
+          if (label) {
+            variationItems.forEach((v) => {
+              const vLabel = v.querySelector(
+                ".variation-label, .variation-label-gallery"
+              )?.textContent;
+              if (vLabel === label) {
+                v.classList.add("active");
+              }
+            });
+          }
+        });
+      });
+    </script>
+  </body>
+</html>

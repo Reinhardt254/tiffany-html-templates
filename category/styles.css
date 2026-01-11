@@ -1,0 +1,990 @@
+@import url("https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&family=Source+Serif+4:ital,opsz,wght@0,8..60,200..900;1,8..60,200..900&display=swap");
+
+/* ---------------Watches Promotional Banner Section---------------- */
+section.watches-promo {
+  width: 100%;
+  padding: 0;
+  background-color: #006b6b;
+  position: relative;
+  overflow: hidden;
+  min-height: 600px;
+  display: flex;
+  align-items: center;
+
+  position: relative;
+  z-index: 1;
+}
+
+.watches-promo-container {
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  position: relative;
+  height: 100%;
+  min-height: 600px;
+}
+
+.watches-promo-content {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  height: 100%;
+  min-height: 600px;
+  position: relative;
+}
+
+.watches-promo-text {
+  flex: 1;
+  padding: 4rem 5rem;
+  z-index: 2;
+  max-width: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 2rem;
+  z-index: 10;
+  position: relative;
+}
+
+.watches-promo-heading {
+  font-family: "Source Serif 4", serif;
+  font-size: 3.5rem;
+  font-weight: 400;
+  color: #000000;
+  margin: 0;
+  padding: 0;
+  line-height: 1.2;
+}
+
+.watches-promo-description {
+  font-family: "Arimo", sans-serif;
+  font-size: 1.2rem;
+  font-weight: 400;
+  color: #000000;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+  max-width: 90%;
+}
+
+.watches-promo-image {
+  flex: 1;
+  height: 100%;
+  min-height: 600px;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+.watches-promo-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+@media (max-width: 1024px) {
+  .watches-promo-content {
+    flex-direction: column;
+    min-height: auto;
+  }
+
+  .watches-promo-text {
+    max-width: 100%;
+    padding: 3rem 2rem;
+    text-align: center;
+  }
+
+  .watches-promo-heading {
+    font-size: 2.5rem;
+  }
+
+  .watches-promo-description {
+    max-width: 100%;
+    font-size: 1.1rem;
+  }
+
+  .watches-promo-image {
+    min-height: 400px;
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  section.watches-promo {
+    min-height: auto;
+  }
+
+  .watches-promo-container {
+    min-height: auto;
+  }
+
+  .watches-promo-content {
+    min-height: auto;
+  }
+
+  .watches-promo-text {
+    padding: 2rem 1.5rem;
+    gap: 1.5rem;
+  }
+
+  .watches-promo-heading {
+    font-size: 2rem;
+  }
+
+  .watches-promo-description {
+    font-size: 1rem;
+  }
+
+  .watches-promo-image {
+    min-height: 300px;
+  }
+}
+
+/* ---------------Gifts Promotional Cards Section---------------- */
+section.gifts-promo {
+  width: 100%;
+  padding: 2rem 0 4rem 0;
+  background-color: #ffffff;
+}
+
+.gifts-promo-swiper {
+  width: 90%;
+  max-width: 1400px;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+.gifts-promo-swiper .swiper-wrapper {
+  display: flex;
+}
+
+.gifts-promo-swiper .swiper-slide {
+  height: auto;
+  display: flex;
+  align-items: stretch;
+}
+
+.gifts-promo-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  position: relative;
+  aspect-ratio: 1/1;
+  background-color: #006b6b;
+  width: 100%;
+  height: 100%;
+}
+
+.gifts-promo-image {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  overflow: hidden;
+}
+
+.gifts-promo-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.gifts-promo-title {
+  font-family: "Source Serif 4", serif;
+  font-size: 1.5rem;
+  font-weight: 400;
+  color: #ffffff;
+  margin: 0;
+  padding: 2rem 1rem;
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  background-color: rgba(0, 107, 107, 0.9);
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* ---------------Gifts Controls Section---------------- */
+section.gifts-controls {
+  width: 100%;
+  padding: 2rem 0;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.gifts-controls-container {
+  width: 90%;
+  max-width: 1400px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+}
+
+.gifts-controls-left {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 2rem;
+  width: auto;
+  box-sizing: border-box;
+}
+
+.gifts-controls-center {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.gifts-controls-right {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  justify-content: flex-end;
+}
+
+.gifts-control-button {
+  display: flex;
+  align-items: center;
+  width: auto;
+  gap: 0.5rem;
+  padding: 0.75rem 1.25rem;
+  box-sizing: border-box;
+  background-color: #ffffff;
+  border: 1px solid #000000;
+  font-family: "Arimo", sans-serif;
+  font-size: 0.875rem;
+  font-weight: 400;
+  color: #000000;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.gifts-control-button:hover {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+.gifts-control-button svg {
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.sort-dropdown {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: auto;
+  box-sizing: border-box;
+}
+
+.sort-dropdown.active .sort-dropdown-toggle svg {
+  transform: rotate(180deg);
+}
+
+.sort-dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  margin-top: 0.5rem;
+  background-color: #ffffff;
+  border: 1px solid #000000;
+  min-width: 200px;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-10px);
+  transition: opacity 0.3s ease, visibility 0.3s ease, transform 0.3s ease;
+  z-index: 1000;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.sort-dropdown.active .sort-dropdown-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.sort-option {
+  display: block;
+  width: 100%;
+  padding: 0.875rem 1.25rem;
+  background: none;
+  border: none;
+  border-bottom: 1px solid #e0e0e0;
+  font-family: "Arimo", sans-serif;
+  font-size: 0.875rem;
+  font-weight: 400;
+  color: #000000;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.sort-option:last-child {
+  border-bottom: none;
+}
+
+.sort-option:hover {
+  background-color: #f5f5f5;
+}
+
+.sort-option.active {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+.gifts-product-count {
+  font-family: "Arimo", sans-serif;
+  font-size: 0.875rem;
+  font-weight: 400;
+  color: #000000;
+}
+
+.gifts-page-title {
+  font-family: "Source Serif 4", serif;
+  font-size: 2.5rem;
+  font-weight: 400;
+  color: #000000;
+  margin: 0;
+  padding: 0;
+}
+
+.gifts-checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: "Arimo", sans-serif;
+  font-size: 0.875rem;
+  font-weight: 400;
+  color: #000000;
+  cursor: pointer;
+}
+
+.gifts-checkbox {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+  accent-color: #000000;
+}
+
+/* ---------------Gifts Products Section---------------- */
+section.gifts-products {
+  width: 100%;
+  padding: 4rem 0;
+  background-color: #ffffff;
+}
+
+.gifts-products-container {
+  width: 90%;
+  max-width: 1400px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 3rem;
+}
+
+.gifts-product-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  background-color: #ffffff;
+}
+
+.gifts-product-image {
+  width: 100%;
+  aspect-ratio: 1/1;
+  margin-bottom: 1.5rem;
+  overflow: hidden;
+  background-color: #f8f8f8;
+  position: relative;
+  cursor: pointer;
+}
+
+.gifts-product-image::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url("https://media.tiffany.com/is/image/tco/2025_HOLIDAY_STILL_5x7_26");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  z-index: 1;
+}
+
+.gifts-product-image:hover::before {
+  opacity: 1;
+}
+
+.gifts-product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: relative;
+  z-index: 0;
+  transition: opacity 0.3s ease;
+}
+
+.gifts-product-image:hover img {
+  opacity: 0.3;
+}
+
+.gifts-add-to-cart {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  width: 44px;
+  height: 44px;
+  background-color: #ffffff;
+  border: 1px solid #000000;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  opacity: 0;
+  transform: translateY(-10px);
+  transition: opacity 0.3s ease, transform 0.3s ease, background-color 0.2s ease;
+  z-index: 1;
+  padding: 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.gifts-product-image:hover .gifts-add-to-cart {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.gifts-add-to-cart:hover {
+  background-color: #000000;
+  border-color: #000000;
+}
+
+.gifts-add-to-cart i {
+  font-size: 1.1rem;
+  color: #000000;
+  transition: color 0.2s ease;
+}
+
+.gifts-add-to-cart:hover i {
+  color: #ffffff;
+}
+
+.gifts-product-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  width: 100%;
+  text-align: center;
+}
+
+.gifts-product-name {
+  font-family: "Source Serif 4", serif;
+  font-size: 1.25rem;
+  font-weight: 400;
+  color: #000000;
+  margin: 0;
+  padding: 0;
+}
+
+.gifts-product-description {
+  font-family: "Arimo", sans-serif;
+  font-size: 0.95rem;
+  font-weight: 400;
+  color: #666666;
+  margin: 0;
+  padding: 0;
+}
+
+.gifts-product-price {
+  font-family: "Arimo", sans-serif;
+  font-size: 1rem;
+  font-weight: 400;
+  color: #000000;
+  margin: 0;
+  padding: 0;
+  margin-top: 0.25rem;
+}
+
+/* Responsive styles for gifts sections */
+@media (max-width: 1024px) {
+  .gifts-promo-swiper {
+    width: 90%;
+  }
+
+  .gifts-products-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+  }
+
+  .gifts-controls-container {
+    flex-direction: row;
+    gap: 1.5rem;
+    align-items: flex-start;
+  }
+
+  .gifts-controls-left,
+  .gifts-controls-right {
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  .gifts-controls-center {
+    width: 100%;
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 768px) {
+  section.gifts-promo {
+    padding: 2rem 0;
+  }
+
+  .gifts-promo-swiper {
+    width: 98%;
+    padding: 0 1rem;
+  }
+
+  .gifts-promo-title {
+    font-size: 1rem;
+    padding: 1.5rem 1rem;
+  }
+
+  section.gifts-controls {
+    padding: 1.5rem 0;
+  }
+
+  .gifts-controls-container {
+    gap: 0.25rem;
+  }
+
+  .gifts-page-title {
+    font-size: 2rem;
+  }
+
+  .sort-dropdown-menu {
+    min-width: 180px;
+    left: 0;
+    right: auto;
+  }
+
+  .gifts-products-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+  }
+
+  section.gifts-products {
+    padding: 2rem 0;
+  }
+
+  .gifts-add-to-cart {
+    opacity: 1;
+    transform: translateY(0);
+    width: auto;
+    height: auto;
+    top: 0.5rem;
+    right: 0.5rem;
+    height: 32px;
+    width: 32px;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    border: none;
+    background-color: #ffffff;
+    color: #000000;
+    margin: 0;
+    box-shadow: none;
+    transition: none;
+    transform: none;
+  }
+
+  .gifts-add-to-cart i {
+    font-size: 1rem;
+  }
+}
+
+/* ---------------Filters Popup---------------- */
+.filters-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 10000;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.filters-overlay.active {
+  opacity: 1;
+  visibility: visible;
+}
+
+.filters-sidebar {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 100%;
+  max-width: 400px;
+  height: 100%;
+  background-color: #ffffff;
+  box-shadow: -2px 0 10px rgba(0, 0, 0, 0.1);
+  transform: translateX(100%);
+  transition: transform 0.3s ease;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  z-index: 10001;
+}
+
+.filters-overlay.active .filters-sidebar {
+  transform: translateX(0);
+}
+
+.filters-close {
+  position: absolute;
+  top: 1.5rem;
+  right: 1.5rem;
+  width: 40px;
+  height: 40px;
+  background-color: #ffffff;
+  border: none;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 10;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  transition: background-color 0.2s ease;
+}
+
+.filters-close:hover {
+  background-color: #f5f5f5;
+}
+
+.filters-heading {
+  font-family: "Arimo", sans-serif;
+  font-size: 1.5rem;
+  font-weight: 400;
+  color: #000000;
+  margin: 0;
+  padding: 2rem 2rem 1.5rem 2rem;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.filters-content {
+  flex: 1;
+  padding: 0;
+  overflow-y: auto;
+}
+
+.filter-group {
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.filter-toggle {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 2rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-family: "Arimo", sans-serif;
+  font-size: 0.95rem;
+  font-weight: 400;
+  color: #000000;
+  text-align: left;
+  transition: background-color 0.2s ease;
+}
+
+.filter-toggle:hover {
+  background-color: #f8f8f8;
+}
+
+.filter-toggle svg {
+  transition: transform 0.3s ease;
+  flex-shrink: 0;
+}
+
+.filter-group-expanded .filter-toggle svg {
+  transform: rotate(180deg);
+}
+
+.filter-content {
+  display: none;
+  padding: 0 2rem 1.5rem 2rem;
+}
+
+.filter-group-expanded .filter-content {
+  display: block;
+}
+
+.filter-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  padding-top: 1rem;
+}
+
+.filter-option {
+  padding: 0.625rem 1.25rem;
+  background-color: #f5f5f5;
+  border: 1px solid #e0e0e0;
+  border-radius: 0;
+  font-family: "Arimo", sans-serif;
+  font-size: 0.875rem;
+  font-weight: 400;
+  color: #000000;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease,
+    color 0.2s ease;
+  white-space: nowrap;
+}
+
+.filter-option:hover {
+  background-color: #e8e8e8;
+  border-color: #000000;
+}
+
+.filter-option.active {
+  background-color: #000000;
+  border-color: #000000;
+  color: #ffffff;
+}
+
+.price-slider-container {
+  position: relative;
+  height: 4px;
+  background-color: #e0e0e0;
+  border-radius: 2px;
+  margin: 2rem 0 1.5rem 0;
+}
+
+.price-slider {
+  position: absolute;
+  width: 100%;
+  height: 10px;
+  background: none;
+  outline: none;
+  -webkit-appearance: none;
+  appearance: none;
+  z-index: 2;
+  margin: -9px;
+  padding: 0;
+}
+
+.price-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  background-color: #000000;
+  border-radius: 50%;
+  cursor: pointer;
+  border: 2px solid #ffffff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  position: relative;
+  z-index: 3;
+}
+
+.price-slider::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  background-color: #000000;
+  border-radius: 50%;
+  cursor: pointer;
+  border: 2px solid #ffffff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  position: relative;
+  z-index: 3;
+}
+
+.price-slider::-webkit-slider-runnable-track {
+  height: 4px;
+  background: transparent;
+}
+
+.price-slider::-moz-range-track {
+  height: 4px;
+  background: transparent;
+}
+
+.price-slider-min {
+  z-index: 2;
+}
+
+.price-slider-max {
+  z-index: 3;
+}
+
+.price-inputs {
+  display: flex;
+  gap: 1rem;
+}
+
+.price-input {
+  width: 100% !important;
+  padding: 0.75rem;
+  border: 1px solid #e0e0e0;
+  font-family: "Arimo", sans-serif;
+  font-size: 0.95rem;
+  color: #000000;
+  background-color: #ffffff;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.price-input:focus {
+  border-color: #000000;
+}
+
+.filters-actions {
+  padding: 1.5rem 2rem 2rem 2rem;
+  display: flex;
+  gap: 1rem;
+  border-top: 1px solid #e0e0e0;
+  margin-top: auto;
+}
+
+.filters-clear-btn {
+  flex: 1;
+  padding: 1rem;
+  background-color: #ffffff;
+  border: 1px solid #000000;
+  font-family: "Arimo", sans-serif;
+  font-size: 0.875rem;
+  font-weight: 400;
+  color: #000000;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.filters-clear-btn:hover {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+.filters-view-btn {
+  flex: 1;
+  padding: 1rem;
+  background-color: #000000;
+  border: 1px solid #000000;
+  font-family: "Arimo", sans-serif;
+  font-size: 0.875rem;
+  font-weight: 400;
+  color: #ffffff;
+  cursor: pointer;
+  transition: background-color 0.2s ease, opacity 0.2s ease;
+}
+
+.filters-view-btn:hover {
+  opacity: 0.9;
+}
+
+@media (min-width: 769px) {
+  .gifts-page-title.mobile-title {
+    display: none;
+  }
+
+  .gifts-page-title.desktop-title {
+    display: block;
+  }
+
+  .gifts-product-count.desktop-title {
+    display: block;
+  }
+
+  .gifts-product-count.mobile-title {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .filters-sidebar {
+    max-width: 100%;
+  }
+
+  .filters-heading {
+    padding: 1.5rem 1.5rem 1rem 1.5rem;
+    font-size: 1.25rem;
+  }
+
+  .filter-toggle {
+    padding: 1.25rem 1.5rem;
+  }
+
+  .filter-content {
+    padding: 0 1.5rem 1.25rem 1.5rem;
+  }
+
+  .filters-actions {
+    padding: 1.25rem 1.5rem 1.5rem 1.5rem;
+    flex-direction: column;
+  }
+
+  .filters-close {
+    top: 1rem;
+    right: 1rem;
+    width: 36px;
+    height: 36px;
+  }
+
+  .filter-options {
+    gap: 0.5rem;
+  }
+
+  .filter-option {
+    padding: 0.5rem 1rem;
+    font-size: 0.8rem;
+  }
+
+  .gifts-page-title.mobile-title {
+    display: block;
+    text-align: center;
+    padding-top: 1rem;
+  }
+
+  .gifts-page-title.desktop-title {
+    display: none;
+  }
+
+  .gifts-product-count.desktop-title {
+    display: none;
+  }
+
+  .gifts-product-count.mobile-title {
+    display: block;
+    text-align: center;
+    padding-top: 0.5rem;
+  }
+}
